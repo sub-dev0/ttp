@@ -5,66 +5,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Tundra Tech — 100% Remote-First Managed Service Provider (MSP). We deliver remote IT helpdesk, proactive cybersecurity & endpoint defense, M365/cloud administration, automated backups, and custom web design, hosting & upkeep.">
-  <meta name="keywords"
-    content="Tundra Tech, remote MSP, managed service provider, remote IT support, cybersecurity, cloud administration, Microsoft 365, website design, website maintenance, web development, cloud hosting">
-  <!-- Anti-Bot & Wayback Machine Archiving Restriction Meta Tags -->
+    content="Tundra Tech — Chill Out. We'll Take It from Here. Simple, reliable remote IT support, security, cloud email, and custom websites for small businesses.">
+
+  <!-- Archiving Restriction Meta Tags -->
+  <!-- Note: Remove "noindex, nofollow" below when you want Google Search to index this page. -->
   <meta name="robots" content="noarchive, noindex, nofollow, noimageindex">
   <meta name="ia_archiver" content="noarchive, disallow">
   <meta name="archive.org_bot" content="noarchive">
   <meta name="wayback-bot" content="noarchive">
 
-  <!-- Security Hardening & Anti-Exploit Headers -->
+  <!-- Strict Content Security Policy (no unsafe-inline or unsafe-eval) -->
+  <!-- TODO(security): Configure HTTP response headers at the hosting/CDN edge for X-Frame-Options: DENY, CSP frame-ancestors 'none', Strict-Transport-Security, and X-Content-Type-Options: nosniff. -->
   <meta http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev https://api.web3forms.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.web3forms.com https://cdn.counter.dev https://counter.dev; form-action 'self' https://api.web3forms.com; object-src 'none';">
-  <meta http-equiv="X-Frame-Options" content="DENY">
+    content="default-src 'self'; script-src 'self' https://cdn.counter.dev; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://cdn.counter.dev https://counter.dev; form-action 'self' https://api.web3forms.com; object-src 'none'; base-uri 'self';">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
-  <meta property="og:title" content="Tundra Tech — Remote-First Managed Service Provider (MSP) & Web Solutions">
-  <meta property="og:description"
-    content="Enterprise-grade remote IT operations, cybersecurity, cloud systems, and custom web design, hosting, and upkeep without the corporate bloat or on-site dispatch fees.">
-  <meta property="og:image" content="assets/logo.png">
-  <title>Tundra Tech — Remote-First Managed Service Provider (MSP) & Web Solutions</title>
 
-  <!-- Google Fonts: Space Grotesk & Inter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tundra Tech — Remote IT Support &amp; Custom Websites">
+  <meta property="og:description"
+    content="Chill Out. We'll Take It from Here. Simple, reliable remote IT support, security, cloud email, and custom websites for small businesses.">
+  <title>Tundra Tech — Remote IT Support &amp; Custom Websites</title>
+
+  <!-- Modern Clean Typography: Outfit & DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=9">
-  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Background Interactive Digital Glacier Canvas -->
-  <canvas id="glacier-canvas"></canvas>
-  <div class="bg-overlay"></div>
-
-  <!-- Navigation Bar -->
-  <header class="navbar">
-    <div class="container nav-container">
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
       <a href="#" class="brand" id="nav-brand">
-        <img src="assets/logo.png" alt="Tundra Tech Logo" class="brand-logo" id="brand-logo-img">
-        <span class="brand-text">Tundra<span style="color: var(--color-primary);">Tech</span></span>
+        <span class="brand-name">Tundra <span>Tech</span></span>
       </a>
 
-      <nav>
-        <ul class="nav-links">
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list" id="nav-list">
           <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#live-projects" class="nav-link">Client Work</a></li>
-          <li><a href="#infrastructure" class="nav-link">Telemetry</a></li>
-          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#work" class="nav-link">Our Work</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
         </ul>
       </nav>
 
-      <div class="nav-actions">
-        <a href="#contact" class="btn btn-primary js-open-modal" id="nav-cta">Get a Quote</a>
-        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-white btn-sm js-open-modal" id="nav-cta">Get in Touch</a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="nav-list">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -74,934 +73,640 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="hero">
-    <div class="container">
-      <div class="hero-grid">
-        <div class="hero-text-col">
-          <div class="hero-pill">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-            100% Remote-First Managed Service Provider (MSP)
-          </div>
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">Remote IT &amp; Web Services for Small Business</span>
 
           <h1 class="hero-title">
-            Chill Out. <span class="text-gradient">We’ll Take It from Here.</span>
+            Chill Out.<br>
+            <span class="hero-accent">We’ll Take It from Here.</span>
           </h1>
 
-          <p class="hero-subtitle">
-            Enterprise-grade remote IT operations, cloud systems, and web solutions without the corporate bloat or costly on-site dispatch fees. From cloud helpdesk and proactive endpoint security to custom web design, hosting, and upkeep—we keep your business running smoothly and securely 24/7.
+          <p class="hero-lead">
+            Simple, dependable remote IT support, security, cloud email, and custom websites. Direct help from a small
+            team—without corporate fluff or on-site travel fees.
           </p>
 
-          <div class="hero-buttons">
-            <a href="#contact" class="btn btn-primary js-open-modal" id="hero-primary-cta">
-              Get Remote IT Assessment
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                stroke-linecap="round" stroke-linejoin="round">
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-white" id="hero-primary-cta">
+              See Our Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <a href="#services" class="btn btn-secondary" id="hero-secondary-cta">
-              Explore Services & SLAs
-            </a>
+            <a href="#services" class="btn btn-ghost" id="hero-secondary-cta">What We Do</a>
           </div>
+
+          <ul class="hero-checks" aria-label="Key guarantees">
+            <li>100% remote support</li>
+            <li>No long-term lock-in</li>
+            <li>You own your accounts &amp; code</li>
+          </ul>
         </div>
 
-        <div class="hero-card-col">
-          <div class="glass-card hero-contact-card">
-            <div class="hero-card-header">
-              <span class="hero-card-badge">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                  </path>
-                </svg>
-                Fast 24-Hour IT Assessment
-              </span>
-              <h3 class="hero-card-title">Get a Free Proposal</h3>
-              <p class="hero-card-sub">Tell us about your IT, cloud, or web needs & receive a custom scope in 24 hours.</p>
-            </div>
+        <!-- Simple Direct Contact Card -->
+        <aside class="contact-card" id="contact-card" aria-labelledby="contact-card-heading">
+          <h2 class="contact-card-title" id="contact-card-heading">Tell us what you need</h2>
+          <p class="contact-card-sub">Send a quick note and get a clear reply within one business day.</p>
 
-            <form id="hero-contact-form" class="hero-form" action="https://api.web3forms.com/submit" method="POST"
-              target="hidden_iframe">
-              <input type="hidden" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
-              <input type="hidden" name="subject" value="New Hero MSP Lead from Tundra Tech!">
-              <input type="hidden" name="from_name" value="Tundra Tech Hero Contact Form">
-              <!-- Security Honeypot to trap automated spam bots -->
-              <input type="text" name="_gotcha" id="hero-honeypot" style="display:none !important;" tabindex="-1"
-                autocomplete="off">
+          <form id="hero-contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST"
+            novalidate>
+            <!-- Public Web3Forms form routing identifier -->
+            <input type="hidden" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
+            <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
+            <input type="hidden" name="from_name" value="Tundra Tech Website">
+            <input type="text" name="_gotcha" id="hero-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
+              aria-hidden="true">
 
-              <div class="form-row">
-                <input type="text" name="name" id="hero-form-name" class="input-field" placeholder="Your Full Name *"
-                  required>
-                <input type="email" name="email" id="hero-form-email" class="input-field" placeholder="Email Address *"
-                  required>
+            <div class="form-row">
+              <div class="field">
+                <label for="hero-form-name" class="field-label">Name *</label>
+                <input type="text" name="name" id="hero-form-name" class="input" placeholder="Your name"
+                  autocomplete="name" required>
               </div>
-
-              <div class="form-row">
-                <input type="text" name="website" id="hero-form-website" class="input-field"
-                  placeholder="Business Name or Website *" required>
-                <input type="tel" name="phone" id="hero-form-phone" class="input-field"
-                  placeholder="Phone Number (Optional)">
-              </div>
-
-              <textarea name="message" id="hero-form-message" class="input-field hero-textarea"
-                placeholder="Describe your needs (Remote IT Helpdesk, M365/Cloud Setup, Endpoint Security, Web Design & Upkeep, etc.) *"
-                required></textarea>
-
-              <button type="submit" class="btn btn-primary hero-submit-btn">
-                Send Proposal Request
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-
-      <!-- Hero Metrics Bar -->
-      <div class="hero-stats" id="hero-stats">
-        <div class="stat-item">
-          <div class="stat-val">100%</div>
-          <div class="stat-lbl">Remote Cloud Operations</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">&lt; 15m</div>
-          <div class="stat-lbl">Critical Incident Response</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">99.99%</div>
-          <div class="stat-lbl">Guaranteed Uptime SLA</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-val">24/7</div>
-          <div class="stat-lbl">Proactive Telemetry & RMM</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MSP Enterprise Trust Signals Strip -->
-  <div class="trust-strip">
-    <div class="container">
-      <div class="trust-grid">
-        <div class="trust-item">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-              <line x1="8" y1="21" x2="16" y2="21"></line>
-              <line x1="12" y1="17" x2="12" y2="21"></line>
-            </svg>
-          </div>
-          <div>
-            <div class="trust-title">Remote IT Helpdesk & Triage</div>
-            <div class="trust-desc">Direct-to-engineer ticketing & remote user setup</div>
-          </div>
-        </div>
-
-        <div class="trust-item">
-          <div class="icon-box icon-box-accent">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-            </svg>
-          </div>
-          <div>
-            <div class="trust-title">Cloud & SaaS Administration</div>
-            <div class="trust-desc">Microsoft 365, Workspace, IAM & Single Sign-On</div>
-          </div>
-        </div>
-
-        <div class="trust-item">
-          <div class="icon-box">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-          </div>
-          <div>
-            <div class="trust-title">Proactive Endpoint Defense</div>
-            <div class="trust-desc">Automated patch management & zero-trust MFA</div>
-          </div>
-        </div>
-
-        <div class="trust-item">
-          <div class="icon-box icon-box-green">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="16 18 22 12 16 6"></polyline>
-              <polyline points="8 6 2 12 8 18"></polyline>
-            </svg>
-          </div>
-          <div>
-            <div class="trust-title">Web Design, Hosting & Upkeep</div>
-            <div class="trust-desc">High-speed custom websites & edge cloud care</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 1. Live Deployed Projects Section -->
-  <section class="section" id="live-projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Client Systems & Deployments</span>
-        <h2 class="section-title">Live Managed Web Platforms</h2>
-        <p class="section-desc">
-          Explore our portfolio of active client websites, web applications, and cloud systems engineered and maintained by Tundra Tech. Click any project card to inspect performance metrics, security scores, or visit the live deployment.
-        </p>
-      </div>
-
-      <div class="live-grid">
-        <!-- Live Project 1: ClearQ -->
-        <div class="glass-card live-card">
-          <div class="browser-frame">
-            <div class="browser-header">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <div class="browser-url">https://www.getclearq.com/</div>
-              <span class="live-indicator"><span class="pulse-dot"></span> LIVE</span>
-            </div>
-            <div class="card-img-wrap js-lightbox-trigger" data-title="ClearQ — AI Support Platform"
-              data-category="SaaS & Support Tech" data-img="assets/live_clearq.png"
-              data-desc="Unified customer support platform combining human empathy with lightning-fast AI efficiency and intelligent ticket routing."
-              data-tech="HTML5, Modern CSS3, JavaScript, AI API" data-speed="0.26s" data-score="100/100">
-              <img src="assets/live_clearq.png" alt="ClearQ Live Website Preview" class="showcase-img">
-              <div class="card-img-overlay">
-                <span class="overlay-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                    style="margin-right: 6px;">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                  Inspect Preview
-                </span>
+              <div class="field">
+                <label for="hero-form-email" class="field-label">Email *</label>
+                <input type="email" name="email" id="hero-form-email" class="input" placeholder="you@company.com"
+                  autocomplete="email" required>
               </div>
             </div>
-          </div>
-          <div class="card-body">
-            <div class="live-card-header">
-              <h3 class="card-title">ClearQ Platform</h3>
-              <span class="domain-tag">getclearq.com</span>
-            </div>
-            <p class="card-text">
-              Unified customer support platform combining human empathy with lightning-fast AI efficiency.
-            </p>
-            <div class="live-card-actions">
-              <a href="https://www.getclearq.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
-                style="width: 100%; text-align: center; justify-content: center;">
-                Visit Live Site
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
 
-        <!-- Live Project 2: SayvSuite -->
-        <div class="glass-card live-card">
-          <div class="browser-frame">
-            <div class="browser-header">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <div class="browser-url">https://sayvsuite.com</div>
-              <span class="live-indicator"><span class="pulse-dot"></span> LIVE</span>
-            </div>
-            <div class="card-img-wrap js-lightbox-trigger" data-title="SayvSuite — Financial Management App"
-              data-category="Fintech & Privacy Software" data-img="assets/live_sayvsuite.png"
-              data-desc="Professional financial management software that respects user privacy with complete local data control and no cloud required."
-              data-tech="HTML5, Custom Dark CSS, Vanilla JS, Privacy Engine" data-speed="0.29s" data-score="99/100">
-              <img src="assets/live_sayvsuite.png" alt="SayvSuite Live Website Preview" class="showcase-img">
-              <div class="card-img-overlay">
-                <span class="overlay-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                    style="margin-right: 6px;">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                  Inspect Preview
-                </span>
+            <div class="form-row">
+              <div class="field">
+                <label for="hero-form-website" class="field-label">Business or Website</label>
+                <input type="text" name="website" id="hero-form-website" class="input" placeholder="Optional"
+                  autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="hero-form-phone" class="field-label">Phone</label>
+                <input type="tel" name="phone" id="hero-form-phone" class="input" placeholder="Optional"
+                  autocomplete="tel">
               </div>
             </div>
-          </div>
-          <div class="card-body">
-            <div class="live-card-header">
-              <h3 class="card-title">SayvSuite Money App</h3>
-              <span class="domain-tag">sayvsuite.com</span>
+
+            <div class="field">
+              <label for="hero-form-message" class="field-label">How can we help? *</label>
+              <textarea name="message" id="hero-form-message" class="input textarea"
+                placeholder="IT support, email setup, backups, a new website, etc." required></textarea>
             </div>
-            <p class="card-text">
-              Professional financial management software respecting privacy with complete local data control.
-            </p>
-            <div class="live-card-actions">
-              <a href="https://sayvsuite.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
-                style="width: 100%; text-align: center; justify-content: center;">
-                Visit Live Site
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </a>
-            </div>
-          </div>
+
+            <button type="submit" class="btn btn-accent btn-full" id="hero-submit-btn">Send Message</button>
+            <p class="form-note">Direct reply within 1 business day. No spam, ever.</p>
+            <p class="form-status" id="hero-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">What We Do</h2>
+          <p class="section-sub">Straightforward IT care and website work, all handled remotely.</p>
         </div>
 
-        <!-- Live Project 3: Perpetual Electric -->
-        <div class="glass-card live-card">
-          <div class="browser-frame">
-            <div class="browser-header">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <div class="browser-url">http://perpetualelectric.net/</div>
-              <span class="live-indicator"><span class="pulse-dot"></span> LIVE</span>
-            </div>
-            <div class="card-img-wrap js-lightbox-trigger" data-title="Perpetual Electric — Smart Power & Solar"
-              data-category="Electrical & Solar Trades" data-img="assets/live_perpetualelectric.png"
-              data-desc="Certified electrical, high-efficiency solar array, and low-voltage smart cabling integration for modern connected living."
-              data-tech="HTML5, Responsive CSS Grid, JavaScript, Savings Calculator" data-speed="0.32s"
-              data-score="98/100">
-              <img src="assets/live_perpetualelectric.png" alt="Perpetual Electric Live Website Preview"
-                class="showcase-img">
-              <div class="card-img-overlay">
-                <span class="overlay-badge">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                    style="margin-right: 6px;">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                  </svg>
-                  Inspect Preview
-                </span>
-              </div>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="live-card-header">
-              <h3 class="card-title">Perpetual Electric</h3>
-              <span class="domain-tag">perpetualelectric.net</span>
-            </div>
-            <p class="card-text">
-              Certified electrical, solar, and low-voltage integration services for modern connected living.
-            </p>
-            <div class="live-card-actions">
-              <a href="http://perpetualelectric.net/" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
-                style="width: 100%; text-align: center; justify-content: center;">
-                Visit Live Site
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. Services & Core Capabilities Section (Full Remote MSP Suite) -->
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">End-to-End Remote MSP Solutions</span>
-        <h2 class="section-title">Remote IT, Security & Web Solutions</h2>
-        <p class="section-desc">
-          We provide modern businesses with complete, hands-off remote IT operations, proactive cybersecurity, cloud administration, and bespoke web design, hosting, and upkeep.
-        </p>
-      </div>
-
-      <div class="solutions-grid-6">
-        <!-- Solution Card 1: Remote IT Support & Helpdesk -->
-        <div class="glass-card offering-card">
-          <div class="offering-header">
-            <div class="icon-box">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
                 <line x1="8" y1="21" x2="16" y2="21"></line>
                 <line x1="12" y1="17" x2="12" y2="21"></line>
               </svg>
             </div>
-            <span class="offering-tag">Remote IT Operations</span>
-          </div>
-          <h3 class="card-title">Remote IT Support & Helpdesk</h3>
-          <p class="card-text">
-            Direct-to-engineer remote IT assistance for your distributed workforce. Fast ticket triage, zero-touch device provisioning, employee onboarding/offboarding, and remote workstation troubleshooting.
-          </p>
-          <ul class="offering-list">
-            <li><span class="dot-active"></span> Direct Slack & Email Engineer Helpdesk</li>
-            <li><span class="dot-active"></span> Zero-Touch Remote Device Provisioning</li>
-            <li><span class="dot-active"></span> User Onboarding & Offboarding Automation</li>
-          </ul>
-        </div>
+            <h3 class="service-title">Remote IT Support</h3>
+            <p class="service-desc">
+              Fast help when computers, software, or accounts act up—so your team stays productive.
+            </p>
+            <ul class="service-list">
+              <li>Day-to-day remote troubleshooting</li>
+              <li>New hire computer &amp; account setup</li>
+              <li>Software installs &amp; cleanup</li>
+            </ul>
+          </article>
 
-        <!-- Solution Card 2: Proactive Cybersecurity & Endpoint Defense -->
-        <div class="glass-card offering-card">
-          <div class="offering-header">
-            <div class="icon-box">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
               </svg>
             </div>
-            <span class="offering-tag">Managed Security & RMM</span>
-          </div>
-          <h3 class="card-title">Cybersecurity & Endpoint Defense</h3>
-          <p class="card-text">
-            Continuous 24/7 endpoint monitoring and management (RMM), automated OS & third-party patch deployment, zero-trust MFA enforcement, anti-phishing safeguards, and rapid threat neutralization.
-          </p>
-          <ul class="offering-list">
-            <li><span class="dot-active"></span> 24/7 RMM Telemetry & Health Monitoring</li>
-            <li><span class="dot-active"></span> Automated Zero-Day & OS Patch Management</li>
-            <li><span class="dot-active"></span> Zero-Trust MFA & Anti-Phishing Defense</li>
-          </ul>
-        </div>
+            <h3 class="service-title">Security &amp; Backups</h3>
+            <p class="service-desc">
+              Practical protection and dependable backups that keep your business files safe.
+            </p>
+            <ul class="service-list">
+              <li>Automatic system &amp; app updates</li>
+              <li>Antivirus &amp; two-factor login setup</li>
+              <li>Scheduled cloud backups &amp; recovery</li>
+            </ul>
+          </article>
 
-        <!-- Solution Card 3: Cloud & SaaS Administration -->
-        <div class="glass-card offering-card">
-          <div class="offering-header">
-            <div class="icon-box icon-box-accent">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
                 <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
               </svg>
             </div>
-            <span class="offering-tag">Cloud & SaaS Systems</span>
-          </div>
-          <h3 class="card-title">Cloud & SaaS Administration</h3>
-          <p class="card-text">
-            Complete administration of your cloud workplace: Microsoft 365, Google Workspace, Azure/AWS cloud environments, centralized Identity & Access Management (IAM), and Single Sign-On (SSO) integration.
-          </p>
-          <ul class="offering-list">
-            <li><span class="dot-active"></span> Microsoft 365 & Google Workspace Admin</li>
-            <li><span class="dot-active"></span> Centralized IAM, RBAC & Single Sign-On (SSO)</li>
-            <li><span class="dot-active"></span> Cloud Migrations & SaaS License Optimization</li>
-          </ul>
-        </div>
+            <h3 class="service-title">Email &amp; Cloud Accounts</h3>
+            <p class="service-desc">
+              Clean setup and day-to-day management for your business email and shared files.
+            </p>
+            <ul class="service-list">
+              <li>Microsoft 365 &amp; Google Workspace</li>
+              <li>User accounts &amp; file permissions</li>
+              <li>Smooth email &amp; file migrations</li>
+            </ul>
+          </article>
 
-        <!-- Solution Card 4: Backup, Disaster Recovery & Continuity -->
-        <div class="glass-card offering-card">
-          <div class="offering-header">
-            <div class="icon-box icon-box-green">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="17 8 12 3 7 8"></polyline>
-                <line x1="12" y1="3" x2="12" y2="15"></line>
-              </svg>
-            </div>
-            <span class="offering-tag">Business Continuity</span>
-          </div>
-          <h3 class="card-title">Backup & Disaster Recovery</h3>
-          <p class="card-text">
-            Automated, encrypted offsite cloud backups and immutable point-in-time snapshots. Rapid disaster recovery protocols protect your critical business data against hardware failures, human error, and ransomware.
-          </p>
-          <ul class="offering-list">
-            <li><span class="dot-active"></span> Automated Encrypted Cloud Snapshots</li>
-            <li><span class="dot-active"></span> Rapid Ransomware Recovery & Failover</li>
-            <li><span class="dot-active"></span> Continuous Data Integrity Verification</li>
-          </ul>
-        </div>
-
-        <!-- Solution Card 5: Custom Web Design & Digital Presence -->
-        <div class="glass-card offering-card">
-          <div class="offering-header">
-            <div class="icon-box">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="16 18 22 12 16 6"></polyline>
                 <polyline points="8 6 2 12 8 18"></polyline>
               </svg>
             </div>
-            <span class="offering-tag">Custom Web Engineering</span>
-          </div>
-          <h3 class="card-title">Custom Web Design & Upkeep</h3>
-          <p class="card-text">
-            Bespoke, high-converting websites and landing page sprints engineered with clean custom code, modern UX layouts, Core Web Vitals speed tuning, and dedicated ongoing maintenance and content updates.
-          </p>
-          <ul class="offering-list">
-            <li><span class="dot-active"></span> 100% Custom Code & Responsive Layouts</li>
-            <li><span class="dot-active"></span> Sub-Second Speed (Lighthouse 95+)</li>
-            <li><span class="dot-active"></span> Ongoing Content Edits & Maintenance Upkeep</li>
-          </ul>
-        </div>
-
-        <!-- Solution Card 6: Managed Cloud Hosting & Web Security -->
-        <div class="glass-card offering-card">
-          <div class="offering-header">
-            <div class="icon-box icon-box-green">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-                <line x1="6" y1="6" x2="6.01" y2="6"></line>
-                <line x1="6" y1="18" x2="6.01" y2="18"></line>
-              </svg>
-            </div>
-            <span class="offering-tag">Edge Infrastructure</span>
-          </div>
-          <h3 class="card-title">Managed Cloud Hosting & Web Security</h3>
-          <p class="card-text">
-            High-speed global edge CDN hosting with 99.99% uptime guarantee, automated SSL/TLS lifecycle, DNSSEC hardening, API secret exposure scanning, and Magecart form-jacking protection.
-          </p>
-          <ul class="offering-list">
-            <li><span class="dot-active"></span> Sub-Second Global Edge CDN Hosting</li>
-            <li><span class="dot-active"></span> 99.99% Guaranteed Infrastructure SLA</li>
-            <li><span class="dot-active"></span> Anti-Leak & Form Skimmer Defense</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. Infrastructure & Threat Telemetry Dashboard -->
-  <section class="section" id="infrastructure">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Proactive Telemetry</span>
-        <h2 class="section-title">Remote MSP & Infrastructure Telemetry</h2>
-        <p class="section-desc">
-          Continuous 24/7 endpoint health monitoring, cloud tenant threat defense, WAF suppression, and automated disaster recovery verification across all client environments.
-        </p>
-      </div>
-
-      <div class="infra-dashboard">
-        <div class="infra-header">
-          <div class="infra-title-wrap">
-            <span class="status-dot"></span>
-            <div>
-              <h3 style="font-size: 1.1rem; color: var(--text-main);">Global Threat Defense & Remote MSP Telemetry</h3>
-              <p style="font-size: 0.8rem; color: var(--text-muted);">Real-time RMM fleet telemetry, cloud tenant security & edge cluster monitoring</p>
-            </div>
-          </div>
-          <span class="sla-badge">99.99% Guaranteed SLA</span>
-        </div>
-
-        <div class="infra-grid">
-          <div class="node-status-card">
-            <div class="node-card-header">
-              <span class="node-name">RMM ENDPOINT FLEET (FLEET-01)</span>
-              <span class="node-live-tag"><span class="pulse-dot"></span> 14ms</span>
-            </div>
-            <div class="node-progress-bar">
-              <div class="node-progress-fill" style="width: 99%;"></div>
-            </div>
-            <div class="node-meta">
-              <span>Threats: 0 Vulnerabilities</span>
-              <span>Patching: Automated</span>
-            </div>
-          </div>
-
-          <div class="node-status-card">
-            <div class="node-card-header">
-              <span class="node-name">CLOUD TENANT GUARD (M365/WORKSPACE)</span>
-              <span class="node-live-tag"><span class="pulse-dot"></span> 18ms</span>
-            </div>
-            <div class="node-progress-bar">
-              <div class="node-progress-fill" style="width: 100%;"></div>
-            </div>
-            <div class="node-meta">
-              <span>MFA: 100% Enforced</span>
-              <span>SSO Identity: Active</span>
-            </div>
-          </div>
-
-          <div class="node-status-card">
-            <div class="node-card-header">
-              <span class="node-name">EDGE WEB CLUSTER (CDN & WAF)</span>
-              <span class="node-live-tag"><span class="pulse-dot"></span> 12ms</span>
-            </div>
-            <div class="node-progress-bar">
-              <div class="node-progress-fill" style="width: 98%;"></div>
-            </div>
-            <div class="node-meta">
-              <span>Threats: 0 Leaks</span>
-              <span>WAF: Active</span>
-            </div>
-          </div>
-
-          <div class="node-status-card">
-            <div class="node-card-header">
-              <span class="node-name">CLOUD BACKUP & DISASTER RECOVERY</span>
-              <span class="node-live-tag"><span class="pulse-dot"></span> 8ms</span>
-            </div>
-            <div class="node-progress-bar">
-              <div class="node-progress-fill" style="width: 100%;"></div>
-            </div>
-            <div class="node-meta">
-              <span>Snapshots: 100% Verified</span>
-              <span>Status: Protected</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. About Us Section (WHO WE ARE & STORY) -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">About Tundra Tech</span>
-        <h2 class="section-title">A Modest Team Big on Quality — 100% Remote-First</h2>
-        <p class="section-desc">
-          No middle management, sales scripts, or expensive on-site travel dispatch fees. Just a dedicated team of passionate engineers who manage cloud infrastructure, endpoints, cybersecurity, and high-speed web solutions.
-        </p>
-      </div>
-
-      <!-- About Story Glass Card -->
-      <div class="glass-card about-story-card">
-        <div class="about-story-grid">
-          <div class="about-story-text">
-            <div class="about-badge">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-              <span>Developer-Owned Remote MSP</span>
-            </div>
-            <h3 class="story-title">End-to-End Remote IT, Cybersecurity & Web Infrastructure</h3>
-            <p class="story-p">
-              We aren't a bloated legacy IT consultancy, nor are we a generic website template shop. Tundra Tech operates as a developer-owned, 100% remote-first Managed Service Provider (MSP). We deliver remote IT helpdesk support, cloud and SaaS administration (Microsoft 365 / Google Workspace), proactive cybersecurity, automated backups, and custom web design, hosting, and upkeep.
+            <h3 class="service-title">Websites &amp; Hosting</h3>
+            <p class="service-desc">
+              Clean, fast websites built from scratch for your business—plus hosting and ongoing edits.
             </p>
-            <p class="story-p">
-              Being 100% remote means zero travel overhead, zero dispatch delays, and direct access to senior engineers through dedicated Slack channels and fast ticketing. We take complete operational ownership of your technology so you can focus entirely on growing your business.
+            <ul class="service-list">
+              <li>Custom mobile-friendly design</li>
+              <li>Reliable hosting &amp; domain setup</li>
+              <li>Content updates &amp; ongoing care</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Engagement Options -->
+        <div class="options-grid" aria-label="Ways to work together">
+          <div class="option-card">
+            <span class="option-tag">Fixed Quote Up Front</span>
+            <h3>One-Time Projects</h3>
+            <p>
+              Need a new website, an email migration, or a security cleanup? We agree on the exact price and timeline
+              before we start.
             </p>
-            <div class="about-values">
-              <div class="value-item">
-                <div class="icon-box">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                  </svg>
-                </div>
-                <div>
-                  <strong>Proactive RMM Telemetry & Automated Patching</strong>
-                  <p>Continuous endpoint monitoring, automated zero-day hot patching, and zero-trust access control.</p>
-                </div>
-              </div>
-              <div class="value-item">
-                <div class="icon-box icon-box-green">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-                    <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-                    <line x1="6" y1="6" x2="6.01" y2="6"></line>
-                    <line x1="6" y1="18" x2="6.01" y2="18"></line>
-                  </svg>
-                </div>
-                <div>
-                  <strong>Zero-Downtime Guarantee (99.99% SLA)</strong>
-                  <p>Automated DNS failover, redundant edge hosting, and verified immutable cloud disaster recovery.</p>
-                </div>
-              </div>
-              <div class="value-item">
-                <div class="icon-box icon-box-accent">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="16 18 22 12 16 6"></polyline>
-                    <polyline points="8 6 2 12 8 18"></polyline>
-                  </svg>
-                </div>
-                <div>
-                  <strong>Complete IT & Web Under One Roof</strong>
-                  <p>Full remote helpdesk, cloud administration, plus custom web design, high-speed hosting, and upkeep.</p>
-                </div>
-              </div>
-            </div>
           </div>
-
-          <div class="about-story-stats">
-            <div class="story-stat-card">
-              <div class="stat-big">0</div>
-              <div class="stat-sub">Data Leaks</div>
-              <p class="stat-detail">Strict zero-exposure policy</p>
-            </div>
-            <div class="story-stat-card">
-              <div class="stat-big">100%</div>
-              <div class="stat-sub">Remote Cloud Ops</div>
-              <p class="stat-detail">Zero dispatch overhead</p>
-            </div>
-            <div class="story-stat-card">
-              <div class="stat-big">&lt;15m</div>
-              <div class="stat-sub">Emergency SLA</div>
-              <p class="stat-detail">Direct engineer escalation</p>
-            </div>
+          <div class="option-card">
+            <span class="option-tag">Month-to-Month</span>
+            <h3>Ongoing Monthly Care</h3>
+            <p>
+              Predictable monthly IT support, updates, backups, and website upkeep for your business—no long-term
+              contracts.
+            </p>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Dedicated Support Channel Highlight Callout -->
-      <div class="glass-card support-channel-highlight" style="margin-top: 36px;">
-        <div class="support-highlight-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-          </svg>
+    <!-- Live Work -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Live Client Work</h2>
+          <p class="section-sub">Real websites built, hosted, and maintained by Tundra Tech.</p>
         </div>
-        <div class="support-highlight-text">
-          <span class="support-highlight-badge">Dedicated Communication Channels</span>
-          <h4>Direct Engineer Support via Private Slack & Dedicated Ticketing</h4>
-          <p>Get instant response times and direct 1-on-1 access to senior engineers via your private Slack channel and automated ticketing, paired with 24/7 emergency escalation for critical issues.</p>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <button type="button" class="work-thumb js-lightbox-trigger"
+              data-title="ClearQ"
+              data-url="https://www.getclearq.com/"
+              data-domain="getclearq.com"
+              data-img="assets/live_clearq.png"
+              data-desc="Custom website built for ClearQ, a customer support platform designed to route and resolve tickets faster."
+              aria-label="Preview ClearQ website">
+              <img src="assets/live_clearq.png" alt="ClearQ website screenshot" class="work-img" loading="lazy">
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">ClearQ</h3>
+                <span class="work-domain">getclearq.com</span>
+              </div>
+              <p class="work-desc">Product website for a modern customer support platform.</p>
+              <div class="work-actions">
+                <a href="https://www.getclearq.com/" target="_blank" rel="noopener noreferrer" class="work-link">
+                  Visit Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="work-preview-link js-lightbox-trigger"
+                  data-title="ClearQ"
+                  data-url="https://www.getclearq.com/"
+                  data-domain="getclearq.com"
+                  data-img="assets/live_clearq.png"
+                  data-desc="Custom website built for ClearQ, a customer support platform designed to route and resolve tickets faster.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <button type="button" class="work-thumb js-lightbox-trigger"
+              data-title="SayvSuite"
+              data-url="https://sayvsuite.com"
+              data-domain="sayvsuite.com"
+              data-img="assets/live_sayvsuite.png"
+              data-desc="Custom product and download site for SayvSuite, a private desktop personal finance application."
+              aria-label="Preview SayvSuite website">
+              <img src="assets/live_sayvsuite.png" alt="SayvSuite website screenshot" class="work-img" loading="lazy">
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">SayvSuite</h3>
+                <span class="work-domain">sayvsuite.com</span>
+              </div>
+              <p class="work-desc">Launch and download site for a private finance desktop app.</p>
+              <div class="work-actions">
+                <a href="https://sayvsuite.com" target="_blank" rel="noopener noreferrer" class="work-link">
+                  Visit Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="work-preview-link js-lightbox-trigger"
+                  data-title="SayvSuite"
+                  data-url="https://sayvsuite.com"
+                  data-domain="sayvsuite.com"
+                  data-img="assets/live_sayvsuite.png"
+                  data-desc="Custom product and download site for SayvSuite, a private desktop personal finance application.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <button type="button" class="work-thumb js-lightbox-trigger"
+              data-title="Perpetual Electric"
+              data-url="http://perpetualelectric.net/"
+              data-domain="perpetualelectric.net"
+              data-img="assets/live_perpetualelectric.png"
+              data-desc="Custom business website and interactive solar savings calculator built for Perpetual Electric."
+              aria-label="Preview Perpetual Electric website">
+              <img src="assets/live_perpetualelectric.png" alt="Perpetual Electric website screenshot" class="work-img"
+                loading="lazy">
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">Perpetual Electric</h3>
+                <span class="work-domain">perpetualelectric.net</span>
+              </div>
+              <p class="work-desc">Business site and savings calculator for an electrical and solar contractor.</p>
+              <div class="work-actions">
+                <a href="http://perpetualelectric.net/" target="_blank" rel="noopener noreferrer" class="work-link">
+                  Visit Site
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="work-preview-link js-lightbox-trigger"
+                  data-title="Perpetual Electric"
+                  data-url="http://perpetualelectric.net/"
+                  data-domain="perpetualelectric.net"
+                  data-img="assets/live_perpetualelectric.png"
+                  data-desc="Custom business website and interactive solar savings calculator built for Perpetual Electric.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer Section -->
-  <footer class="footer">
+    <!-- How It Works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-sub">Simple from the first email to ongoing support.</p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">1</span>
+            <h3>Tell us what’s on your plate</h3>
+            <p>Send a quick note about your IT issues, email setup, or website needs. No long forms or sales calls.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">2</span>
+            <h3>Get a clear plan &amp; price</h3>
+            <p>We reply within one business day with what it will take, what it costs, and a clear timeline.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">3</span>
+            <h3>We handle it remotely</h3>
+            <p>Start with a one-time fix or build, and add monthly support only if it makes sense for your team.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2 class="section-title">Small business. Straight answers.</h2>
+          <p class="about-p">
+            Tundra Tech is a modest, 100% remote IT and web shop. We built it for small businesses that want dependable
+            tech support and a clean website without paying for bloated agencies, sales reps, or on-site travel fees.
+          </p>
+          <p class="about-p">
+            When you need something fixed or updated, you talk directly to the person who knows your setup and does the
+            work. Clear pricing, honest advice, and zero lock-in.
+          </p>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-white js-open-modal">Start a Conversation</a>
+          </div>
+        </div>
+
+        <div class="about-points">
+          <div class="point-card">
+            <h3>100% Remote</h3>
+            <p>Faster help and lower cost—no waiting around for a technician to drive out.</p>
+          </div>
+          <div class="point-card">
+            <h3>Direct Support</h3>
+            <p>No call centers or handoffs. Reach the person actually managing your setup.</p>
+          </div>
+          <div class="point-card">
+            <h3>You Own Everything</h3>
+            <p>Your domain, email accounts, and website code always stay in your name.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="section-header faq-header">
+          <h2 class="section-title">Common Questions</h2>
+          <p class="section-sub">Quick answers before you reach out.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Do I have to sign a long-term contract?</summary>
+            <p>No. You can start with a one-time project or month-to-month support and stop whenever you want.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you only work remotely?</summary>
+            <p>Yes, 100% remote. Most computer issues, email setups, security updates, and website changes don’t need an
+              on-site visit, which keeps response times faster and costs lower.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Who owns my website, domain, and email accounts?</summary>
+            <p>You do, 100%. Your domain name, Microsoft 365 or Google Workspace accounts, and finished website code
+              always stay in your name.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can you take over an existing website or IT setup?</summary>
+            <p>Yes. We can clean up, secure, and maintain what you already have—or help you rebuild if starting fresh
+              makes more sense.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How fast do you respond?</summary>
+            <p>New inquiries get a clear reply within one business day. Active clients get direct email and ticket
+              support with fast turnaround when something breaks.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2 class="cta-title">Ready to hand off the tech headaches?</h2>
+          <p class="cta-sub">Send a quick message and get a straightforward reply within one business day.</p>
+        </div>
+        <a href="#contact" class="btn btn-accent js-open-modal">Get in Touch</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-top">
         <div class="footer-brand">
           <a href="#" class="brand">
-            <img src="assets/logo.png" alt="Tundra Tech Logo" class="brand-logo">
-            <span class="brand-text">Tundra<span style="color: var(--color-primary);">Tech</span></span>
+            <span class="brand-name">Tundra <span>Tech</span></span>
           </a>
-          <p>
-            Modest, high-performance, 100% remote Managed Service Provider (MSP). Delivering remote IT operations, cloud & SaaS administration, proactive cybersecurity, and custom web design, hosting, and upkeep.
-          </p>
+          <p class="footer-tagline">Modest, remote-first IT support and custom websites.</p>
         </div>
 
-        <div>
-          <h4 class="footer-heading">Services</h4>
-          <ul class="footer-links">
-            <li><a href="#services">Remote IT Helpdesk</a></li>
-            <li><a href="#services">Cloud & SaaS Admin (M365)</a></li>
-            <li><a href="#services">Cybersecurity & RMM</a></li>
-            <li><a href="#services">Backup & Disaster Recovery</a></li>
-            <li><a href="#services">Custom Web Design & Upkeep</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="footer-heading">Interactive</h4>
-          <ul class="footer-links">
-            <li><a href="#live-projects">Managed Client Deployments</a></li>
-            <li><a href="#infrastructure">Live Telemetry & SLAs</a></li>
-            <li><a href="#about">About Our Remote Model</a></li>
-            <li><a href="#contact" class="js-open-modal">Get a Quote</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="footer-heading">Company & Legal</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Tundra Tech</a></li>
-            <li><a href="#contact" class="js-open-modal">Contact Engineers</a></li>
-            <li><a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Policy</a></li>
-            <li><a href="#" class="js-open-terms" id="footer-terms-link">End User Agreement</a></li>
-          </ul>
-        </div>
+        <ul class="footer-nav">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
       </div>
 
       <div class="footer-bottom">
-        <div class="footer-copy-wrap">
-          <span>&copy; 2026 Tundra Tech Managed Service Provider. All rights reserved.</span>
-          <span class="footer-sep">•</span>
-          <a href="#" class="js-open-privacy footer-legal-link">Privacy Policy</a>
-          <span class="footer-sep">•</span>
-          <a href="#" class="js-open-terms footer-legal-link">End User Agreement</a>
+        <span>&copy; 2026 Tundra Tech. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Policy</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="#" class="js-open-terms" id="footer-terms-link">End User Agreement</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Contact / Project Quote Modal -->
-  <div class="modal-backdrop" id="modal-backdrop">
-    <div class="modal-box">
-      <button class="modal-close" id="modal-close">&times;</button>
-      <h3 style="font-size: 1.8rem; margin-bottom: 8px;">Request a Proposal or Audit</h3>
-      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">
-        Tell us about your remote IT operations, cloud workspaces, cybersecurity goals, or custom web design and upkeep needs. We'll provide a transparent scope within 24 hours.
-      </p>
+  <!-- Contact Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-heading"
+    hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <h2 class="modal-title" id="modal-heading">Get in Touch</h2>
+      <p class="modal-sub">Tell us what you need help with and we’ll reply within one business day.</p>
 
-      <form id="modal-form" action="https://api.web3forms.com/submit" method="POST" target="hidden_iframe">
+      <form id="modal-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <!-- Public Web3Forms form routing identifier -->
         <input type="hidden" id="form-access-key" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
-        <input type="hidden" name="subject" value="New Tundra Tech MSP & Web Lead!">
-        <input type="hidden" name="from_name" value="Tundra Tech Remote MSP Form">
-        <!-- Security Honeypot to trap automated spam bots -->
-        <input type="text" name="_gotcha" id="modal-honeypot" style="display:none !important;" tabindex="-1"
-          autocomplete="off">
+        <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
+        <input type="hidden" name="from_name" value="Tundra Tech Contact Modal">
+        <input type="text" name="_gotcha" id="modal-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
+          aria-hidden="true">
 
-        <input type="text" name="name" id="form-name" class="input-field" placeholder="Your Full Name *" required>
-        <input type="email" name="email" id="form-email" class="input-field"
-          placeholder="Email Address (e.g. yourname@domain.com) *" required>
-        <input type="text" name="website" id="form-website" class="input-field"
-          placeholder="Business Name or Current Website URL *">
-        <textarea name="message" id="form-message" class="input-field" style="height: 95px; resize: none;"
-          placeholder="Describe your needs (Remote IT Helpdesk, M365 Setup, Cybersecurity Hardening, Custom Web Design, Ongoing IT Support, etc.) *"
-          required></textarea>
-        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Proposal Request</button>
+        <div class="field">
+          <label for="form-name" class="field-label">Name *</label>
+          <input type="text" name="name" id="form-name" class="input" placeholder="Your name" autocomplete="name"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="form-email" class="field-label">Email *</label>
+          <input type="email" name="email" id="form-email" class="input" placeholder="you@company.com"
+            autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="form-website" class="field-label">Business or Website</label>
+          <input type="text" name="website" id="form-website" class="input" placeholder="Optional"
+            autocomplete="organization">
+        </div>
+
+        <div class="field">
+          <label for="form-message" class="field-label">How can we help? *</label>
+          <textarea name="message" id="form-message" class="input textarea"
+            placeholder="IT support, email setup, backups, a new website, etc." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-full" id="modal-submit-btn">Send Message</button>
+        <p class="form-status" id="modal-form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
 
-  <!-- Portfolio Lightbox Overlay Modal -->
-  <div class="lightbox-backdrop" id="lightbox-backdrop">
-    <div class="lightbox-box">
-      <button class="lightbox-close" id="lightbox-close">&times;</button>
-      <div class="lightbox-grid">
-        <div class="lightbox-preview-col">
-          <div class="browser-frame">
-            <div class="browser-header">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-              <div class="browser-url">Client Work Design Showcase</div>
-            </div>
-            <img src="" id="lightbox-img" alt="Project Full Preview" class="lightbox-img">
-          </div>
+  <!-- Project Preview Lightbox -->
+  <div class="modal-backdrop" id="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title"
+    hidden>
+    <div class="modal-panel lightbox-panel">
+      <button type="button" class="modal-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <div class="lightbox-media">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" id="lightbox-img"
+          alt="Website preview" class="lightbox-img">
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h2 class="lightbox-title" id="lightbox-title">Project</h2>
+          <p class="lightbox-desc" id="lightbox-desc"></p>
         </div>
-        <div class="lightbox-info-col">
-          <span class="badge badge-accent" id="lightbox-category">SaaS App</span>
-          <h2 class="lightbox-title" id="lightbox-title">Project Title</h2>
-
-          <div class="lightbox-stats-row">
-            <div class="lightbox-stat">
-              <span class="lbl">Page Speed</span>
-              <span class="val" id="lightbox-speed">0.32s</span>
-            </div>
-            <div class="lightbox-stat">
-              <span class="lbl">Lighthouse Score</span>
-              <span class="val" id="lightbox-score" style="color: #34d399;">99 / 100</span>
-            </div>
-          </div>
-
-          <p class="lightbox-desc" id="lightbox-desc">
-            Project description...
-          </p>
-
-          <div style="margin-top: 15px;">
-            <h4 style="font-size: 0.85rem; text-transform: uppercase; color: var(--text-dim); margin-bottom: 8px;">
-              Technologies Used</h4>
-            <div style="color: var(--color-primary); font-family: monospace; font-size: 0.9rem;" id="lightbox-tech">
-              HTML5, CSS3, JS
-            </div>
-          </div>
-
-          <div style="margin-top: 25px; display: flex; gap: 12px;">
-            <a href="#contact" class="btn btn-primary js-open-modal js-close-lightbox"
-              style="flex: 1; text-align: center; justify-content: center;">Want a Site Like This?</a>
-          </div>
+        <div class="lightbox-actions">
+          <a href="#" id="lightbox-live-link" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">
+            Visit Live Site
+          </a>
+          <button type="button" class="btn btn-ghost btn-sm js-open-modal js-close-lightbox">
+            Ask About a Site
+          </button>
         </div>
       </div>
     </div>
   </div>
 
   <!-- Privacy Policy Modal -->
-  <div class="modal-backdrop" id="privacy-backdrop">
-    <div class="modal-box legal-modal-box">
-      <button class="modal-close" id="privacy-modal-close">&times;</button>
-      <div class="legal-modal-header">
-        <span class="legal-badge">Privacy Policy</span>
-        <h3 class="legal-modal-title">Privacy Policy</h3>
-        <p class="legal-modal-sub">Last updated: August 2026</p>
-      </div>
-      <div class="legal-modal-content">
+  <div class="modal-backdrop" id="privacy-backdrop" role="dialog" aria-modal="true"
+    aria-labelledby="privacy-modal-title" hidden>
+    <div class="modal-panel legal-panel">
+      <button type="button" class="modal-close" id="privacy-modal-close" aria-label="Close privacy policy">&times;</button>
+      <h2 class="modal-title" id="privacy-modal-title">Privacy Policy</h2>
+      <p class="modal-sub">Last updated: August 2026</p>
+
+      <div class="legal-body">
         <section class="legal-section">
-          <h4>1. Overview</h4>
-          <p>Tundra Tech ("we", "our", or "us") respects your privacy and is dedicated to safeguarding any personal data
-            shared with us through our website, contact forms, and managed IT & web services.</p>
+          <h3>1. Overview</h3>
+          <p>Tundra Tech respects your privacy and safeguards any contact information you choose to share through our
+            website and services.</p>
         </section>
 
         <section class="legal-section">
-          <h4>2. Information We Collect</h4>
-          <p>We only collect personal information that you voluntarily provide when contacting us for managed IT support,
-            cloud administration, cybersecurity audits, web development, or monthly care services. This includes:</p>
-          <ul>
-            <li>Your name and contact email address</li>
-            <li>Your business name, website URL, or technical infrastructure details</li>
-            <li>Inquiry messages submitted through our proposal request forms</li>
-          </ul>
+          <h3>2. Information We Collect</h3>
+          <p>We only collect what you voluntarily enter in our contact forms—such as your name, email address, optional
+            phone number, business name, and message.</p>
         </section>
 
         <section class="legal-section">
-          <h4>3. How We Use Your Information</h4>
-          <p>Information provided is used strictly for legitimate operational purposes:</p>
-          <ul>
-            <li>Responding to your inquiries and delivering customized MSP & web service estimates</li>
-            <li>Executing remote IT onboarding, cloud workspace provisioning, and ongoing maintenance plans</li>
-            <li>Communicating urgent technical notices, security patches, or status telemetry</li>
-          </ul>
+          <h3>3. How We Use It</h3>
+          <p>We use your information only to reply to your inquiry, prepare project estimates, and provide the IT or web
+            services you request.</p>
         </section>
 
         <section class="legal-section">
-          <h4>4. Data Protection & Non-Disclosure</h4>
-          <p>We do not sell, rent, trade, or transfer your personal or organizational information to third parties. All submissions
-            are protected using modern encryption standards (HTTPS/TLS) and secure infrastructure.</p>
+          <h3>4. No Selling or Sharing</h3>
+          <p>We never sell, rent, or trade your information to third parties. All form submissions are sent over
+            encrypted HTTPS.</p>
         </section>
       </div>
-      <div class="legal-modal-footer">
-        <button class="btn btn-secondary js-close-privacy" style="width: 100%;">Close Policy</button>
+
+      <div class="legal-footer">
+        <button type="button" class="btn btn-ghost btn-full js-close-privacy">Close</button>
       </div>
     </div>
   </div>
 
   <!-- End User Agreement Modal -->
-  <div class="modal-backdrop" id="terms-backdrop">
-    <div class="modal-box legal-modal-box">
-      <button class="modal-close" id="terms-modal-close">&times;</button>
-      <div class="legal-modal-header">
-        <span class="legal-badge">Terms of Service</span>
-        <h3 class="legal-modal-title">End User Agreement</h3>
-        <p class="legal-modal-sub">Last updated: August 2026</p>
-      </div>
-      <div class="legal-modal-content">
+  <div class="modal-backdrop" id="terms-backdrop" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title"
+    hidden>
+    <div class="modal-panel legal-panel">
+      <button type="button" class="modal-close" id="terms-modal-close" aria-label="Close terms">&times;</button>
+      <h2 class="modal-title" id="terms-modal-title">End User Agreement</h2>
+      <p class="modal-sub">Last updated: August 2026</p>
+
+      <div class="legal-body">
         <section class="legal-section">
-          <h4>1. Acceptance of Terms</h4>
-          <p>By accessing Tundra Tech's website, requesting proposals, or subscribing to managed IT support, cloud
-            hosting, or monthly MSP care plans, you ("Client") agree to these terms.</p>
+          <h3>1. Acceptance of Terms</h3>
+          <p>By using Tundra Tech&rsquo;s website or engaging our remote IT, hosting, or website services, you agree to
+            these terms.</p>
         </section>
 
         <section class="legal-section">
-          <h4>2. Scope of Remote MSP & Web Services</h4>
-          <p>Tundra Tech offers 100% remote Managed Service Provider solutions, including remote IT helpdesk, cloud & SaaS
-            administration (Microsoft 365 / Google Workspace), endpoint security, automated backups, custom web design,
-            high-speed cloud hosting, and monthly upkeep retainers.</p>
+          <h3>2. Services</h3>
+          <p>Tundra Tech provides remote IT support, security and backup management, Microsoft 365 and Google Workspace
+            administration, custom website builds, hosting, and ongoing maintenance.</p>
         </section>
 
         <section class="legal-section">
-          <h4>3. Intellectual Property Ownership</h4>
-          <p>Upon full payment of invoice balances, Client receives complete ownership of final custom website designs,
-            copy, and client-specific code deliverables.</p>
+          <h3>3. Ownership</h3>
+          <p>Upon full payment, you retain 100% ownership of your custom website design, content, and source code, as
+            well as your own domain names and cloud accounts.</p>
         </section>
 
         <section class="legal-section">
-          <h4>4. Maintenance & Uptime SLA</h4>
-          <p>Clients subscribed to monthly MSP and website care plans receive 24/7 telemetry monitoring, proactive security
-            patching, and automated cloud backups under the agreed SLA response tiers.</p>
+          <h3>4. Domains &amp; Third-Party Costs</h3>
+          <p>Domains kept in your own registrar carry no extra management fee. Third-party subscriptions such as
+            Microsoft 365, Google Workspace, dedicated servers, or paid plugins are billed pass-through at cost.</p>
         </section>
 
         <section class="legal-section">
-          <h4>5. Domain Ownership & Administration</h4>
-          <p>Clients retain 100% direct ownership of domain names registered under their registrar account. Delegated
-            DNS access carries no additional fee. Managed domains registered by us are billed annually at direct cost plus a
-            standard pass-through DNS administration fee. Automated SSL certificates and DNSSEC security routing are
-            included at no additional cost.</p>
-        </section>
-
-        <section class="legal-section">
-          <h4>6. Hosting, Email & Pass-Through Costs</h4>
-          <p>Monthly plans include base static edge CDN hosting (up to 5 GB storage). Dedicated VPS servers,
-            e-commerce database engines, corporate workspace licenses (Google Workspace/Microsoft 365), commercial plugin
-            subscriptions, and external API fees are billed directly pass-through at cost.</p>
-        </section>
-
-        <section class="legal-section">
-          <h4>7. Project Scope, Rebuilds & Migrations</h4>
-          <p>Monthly retainers cover ongoing IT care, endpoint defense, and standard content/layout upkeep. Initial custom
-            builds, major cloud migrations, full infrastructure overhauls, and graphic rebrands are quoted separately as one-time project sprints.</p>
+          <h3>5. Retainers vs. New Projects</h3>
+          <p>Monthly care plans cover ongoing support, updates, backups, and routine edits. New website builds, full
+            account migrations, and redesigns are quoted separately up front.</p>
         </section>
       </div>
-      <div class="legal-modal-footer">
-        <button class="btn btn-secondary js-close-terms" style="width: 100%;">Accept & Close</button>
+
+      <div class="legal-footer">
+        <button type="button" class="btn btn-ghost btn-full js-close-terms">Close</button>
       </div>
     </div>
   </div>
 
-  <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
-
-  <script src="glacier.js?v=7"></script>
+  <script src="glacier.js" defer></script>
   <!-- Counter.dev Privacy Analytics -->
+  <!-- TODO(security): Pin a specific version and add Subresource Integrity (SRI) if Counter.dev publishes versioned script releases. -->
   <script src="https://cdn.counter.dev/script.js" data-id="001f682b-993e-48af-99c7-41fc0d44f72b"
-    data-utcoffset="-4"></script>
+    data-utcoffset="-4" defer></script>
 </body>
 
 </html>
