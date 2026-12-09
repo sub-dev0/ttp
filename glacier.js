@@ -1,5 +1,5 @@
 /**
- * Tundra Tech — Navigation, Modals, Lightbox & Contact Forms
+ * Tundra Tech — Theme Switcher, Navigation, Modals, Lightbox & Contact Forms
  */
 
 'use strict';
@@ -9,11 +9,56 @@ document.addEventListener('DOMContentLoaded', () => {
     return;
   }
 
+  initThemeScheme();
   initHeaderNavigation();
   initModals();
   initProjectLightbox();
   initContactForms();
 });
+
+/* Light / Dark Theme Toggle */
+function initThemeScheme() {
+  const toggleBtn = document.getElementById('scheme-toggle');
+  const labelEl = document.getElementById('scheme-label');
+  const root = document.documentElement;
+
+  function applyScheme(scheme) {
+    const resolved = scheme === 'dark' ? 'dark' : 'light';
+    root.dataset.scheme = resolved;
+    if (toggleBtn) {
+      toggleBtn.setAttribute('aria-pressed', resolved === 'dark' ? 'true' : 'false');
+    }
+    if (labelEl) {
+      labelEl.textContent = resolved === 'dark' ? 'Light' : 'Dark';
+    }
+  }
+
+  let initial = 'light';
+  try {
+    const saved = window.localStorage.getItem('tt-scheme');
+    if (saved === 'light' || saved === 'dark') {
+      initial = saved;
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      initial = 'dark';
+    }
+  } catch {
+    initial = 'light';
+  }
+
+  applyScheme(initial);
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      const next = root.dataset.scheme === 'dark' ? 'light' : 'dark';
+      applyScheme(next);
+      try {
+        window.localStorage.setItem('tt-scheme', next);
+      } catch {
+        // Ignore storage restrictions in private browsing modes
+      }
+    });
+  }
+}
 
 /* Wayback Machine & Web Archiver Guard */
 function initArchiveRestriction() {
@@ -99,22 +144,6 @@ function initHeaderNavigation() {
       }
     });
   }
-
-  if (!header) return;
-
-  let scrollTicking = false;
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (scrollTicking) return;
-      scrollTicking = true;
-      window.requestAnimationFrame(() => {
-        header.classList.toggle('scrolled', window.scrollY > 16);
-        scrollTicking = false;
-      });
-    },
-    { passive: true }
-  );
 }
 
 /* Accessible Modals */

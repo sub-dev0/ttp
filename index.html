@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-scheme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -22,91 +22,105 @@
   <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
 
+  <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f0d" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tundra Tech — Remote Full-Stack Web, App &amp; Cloud Product Engineering">
   <meta property="og:description"
     content="Tundra Tech — Remote Full-Stack Web, App & Cloud Product Engineering.">
   <title>Tundra Tech — Remote Full-Stack Web, App &amp; Cloud Product Engineering</title>
 
-  <!-- Modern Clean Typography: Outfit & DM Sans -->
+  <!-- Typography Stack: Space Grotesk, Inter, Geist Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
   <!-- Header -->
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand" id="nav-brand">
-        <span class="brand-name">Tundra <span>Tech</span></span>
-      </a>
+  <header class="tb-container tb-header" id="site-header">
+    <a href="#" class="tb-wordmark" id="nav-brand" aria-label="TundraTech home">
+      Tundra<span class="tb-brand-accent">Tech</span>
+    </a>
 
-      <nav class="main-nav" aria-label="Main navigation">
-        <ul class="nav-list" id="nav-list">
-          <li><a href="#services" class="nav-link">What We Do</a></li>
-          <li><a href="#work" class="nav-link">Work</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-        </ul>
-      </nav>
+    <nav class="tb-nav" id="nav-list" aria-label="Main">
+      <a href="#services" class="nav-link">What We Do</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
 
-      <div class="header-actions">
-        <a href="#contact" class="btn btn-white btn-sm js-open-modal" id="nav-cta">Get in Touch</a>
-        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false"
-          aria-controls="nav-list">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-      </div>
+    <span class="tb-push"></span>
+
+    <div class="tb-header-actions">
+      <button type="button" class="btn tb-scheme-btn" id="scheme-toggle" aria-label="Toggle light and dark theme"
+        aria-pressed="false">
+        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <span class="tb-scheme-label" id="scheme-label">Dark</span>
+      </button>
+
+      <a href="#contact" class="btn primary js-open-modal" id="nav-cta">Get in Touch</a>
+
+      <button type="button" class="btn tb-mobile-toggle" id="mobile-toggle" aria-label="Toggle menu"
+        aria-expanded="false" aria-controls="nav-list">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
     </div>
   </header>
 
   <main id="main-content">
     <!-- Hero -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="hero-kicker">Development Operations 100% Remote</span>
+    <section class="tb-container tb-hero" id="hero">
+      <div class="tb-hero-copy">
+        <span class="tb-eyebrow tb-hero-eyebrow">Development Operations 100% Remote</span>
 
-          <h1 class="hero-title">
-            Chill Out.<br>
-            <span class="hero-accent">We’ll Take It from Here.</span>
-          </h1>
+        <h1 class="tb-display xl">
+          Chill Out.<br>
+          We’ll Take It<br>
+          from Here<span class="tb-brand-accent">.</span>
+        </h1>
 
-          <p class="hero-lead">
-            As End-End Product Engineers, we design and build cutting edge scalable applications and software. We handle
-            the entire process from code-deploy-secure.
-          </p>
+        <p class="tb-hero-note">
+          As End-End Product Engineers, we design and build cutting edge scalable applications and software. We handle
+          the entire process from code-deploy-secure.
+        </p>
 
-          <div class="hero-actions">
-            <a href="#work" class="btn btn-white" id="hero-primary-cta">
-              See Our Work
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-            <a href="#services" class="btn btn-ghost" id="hero-secondary-cta">What We Do</a>
-          </div>
+        <div class="tb-hero-actions">
+          <a href="#work" class="btn primary tb-btn-lg" id="hero-primary-cta">
+            See Our Work
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="#services" class="btn tb-btn-lg" id="hero-secondary-cta">What We Do</a>
         </div>
+      </div>
 
-        <!-- Direct Contact Card -->
-        <aside class="contact-card" id="contact-card" aria-labelledby="contact-card-heading">
-          <h2 class="contact-card-title" id="contact-card-heading">Start a conversation</h2>
-          <p class="contact-card-sub">Tell us what you're building and we’ll reply within a business day.</p>
+      <!-- Direct Contact Card -->
+      <aside class="tb-hero-side" id="contact-card" aria-labelledby="contact-card-heading">
+        <div class="tb-panel">
+          <div class="tb-panel-head">
+            <h2 class="tb-display sm" id="contact-card-heading">Start a conversation</h2>
+            <p class="tb-panel-sub">Tell us what you're building and we’ll reply within a business day.</p>
+          </div>
 
-          <form id="hero-contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST"
+          <form id="hero-contact-form" class="tb-form" action="https://api.web3forms.com/submit" method="POST"
             novalidate>
             <!-- Public Web3Forms form routing identifier -->
             <input type="hidden" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
@@ -115,262 +129,371 @@
             <input type="text" name="_gotcha" id="hero-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
               aria-hidden="true">
 
-            <div class="form-row">
-              <div class="field">
-                <label for="hero-form-name" class="field-label">Name *</label>
-                <input type="text" name="name" id="hero-form-name" class="input" placeholder="Your name"
-                  autocomplete="name" required>
+            <div class="tb-form-row">
+              <div class="tb-field">
+                <label for="hero-form-name" class="tb-label">Name *</label>
+                <input type="text" name="name" id="hero-form-name" placeholder="Your name" autocomplete="name" required>
               </div>
-              <div class="field">
-                <label for="hero-form-email" class="field-label">Email *</label>
-                <input type="email" name="email" id="hero-form-email" class="input" placeholder="you@company.com"
-                  autocomplete="email" required>
+              <div class="tb-field">
+                <label for="hero-form-email" class="tb-label">Email *</label>
+                <input type="email" name="email" id="hero-form-email" placeholder="you@company.com" autocomplete="email"
+                  required>
               </div>
             </div>
 
-            <div class="form-row">
-              <div class="field">
-                <label for="hero-form-website" class="field-label">Company or Site</label>
-                <input type="text" name="website" id="hero-form-website" class="input" placeholder="Optional"
+            <div class="tb-form-row">
+              <div class="tb-field">
+                <label for="hero-form-website" class="tb-label">Company or Site</label>
+                <input type="text" name="website" id="hero-form-website" placeholder="Optional"
                   autocomplete="organization">
               </div>
-              <div class="field">
-                <label for="hero-form-phone" class="field-label">Phone</label>
-                <input type="tel" name="phone" id="hero-form-phone" class="input" placeholder="Optional"
-                  autocomplete="tel">
+              <div class="tb-field">
+                <label for="hero-form-phone" class="tb-label">Phone</label>
+                <input type="tel" name="phone" id="hero-form-phone" placeholder="Optional" autocomplete="tel">
               </div>
             </div>
 
-            <div class="field">
-              <label for="hero-form-message" class="field-label">What are you working on? *</label>
-              <textarea name="message" id="hero-form-message" class="input textarea"
-                placeholder="Website, web or desktop app, cloud architecture, or product launch..."
-                required></textarea>
+            <div class="tb-field">
+              <label for="hero-form-message" class="tb-label">What are you working on? *</label>
+              <textarea name="message" id="hero-form-message"
+                placeholder="Website, web or desktop app, cloud architecture, or product launch..." required></textarea>
             </div>
 
-            <button type="submit" class="btn btn-accent btn-full" id="hero-submit-btn">Send Message</button>
+            <button type="submit" class="btn primary tb-btn-lg tb-btn-full" id="hero-submit-btn">Send Message</button>
             <p class="form-status" id="hero-form-status" role="status" aria-live="polite"></p>
           </form>
-        </aside>
-      </div>
+        </div>
+      </aside>
     </section>
 
-    <!-- Core Stack Strip -->
-    <div class="stack-strip" aria-label="Core stack">
-      <div class="container stack-inner">
-        <span class="stack-label">Stack</span>
-        <ul class="stack-list">
-          <li>Front &amp; Backend</li>
-          <li>Modern Frameworks</li>
-          <li>Cloud Compute</li>
-          <li>Reliable Code</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- What We Do -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">What We Do</h2>
-          <p class="section-sub">End-to-end web and app engineering—from initial code to secure, scalable cloud production.</p>
+    <!-- Stack Stat Tiles -->
+    <section class="tb-container tb-section tb-section-tight" aria-label="Core stack">
+      <div class="tb-stats">
+        <div class="tb-stat ink">
+          <span class="tb-eyebrow">Stack</span>
+          <b>Front &amp; Backend</b>
         </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <h3 class="service-title">Web &amp; App Development</h3>
-            <p class="service-desc">
-              High performing reliable applications. Maintained and built to last.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-              </svg>
-            </div>
-            <h3 class="service-title">Architecture &amp; Deployment</h3>
-            <p class="service-desc">
-              Automation, infrastructure, and seamless migrations to ensure a strong product launch.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-            </div>
-            <h3 class="service-title">Production Security &amp; Reliability</h3>
-            <p class="service-desc">
-              Monitored, secured, and backed up to make sure your product and data stays where we put it.
-            </p>
-          </article>
+        <div class="tb-stat">
+          <span class="tb-eyebrow">Stack</span>
+          <b>Modern Frameworks</b>
+        </div>
+        <div class="tb-stat">
+          <span class="tb-eyebrow">Stack</span>
+          <b>Cloud Compute</b>
+        </div>
+        <div class="tb-stat">
+          <span class="tb-eyebrow">Stack</span>
+          <b>Reliable Code</b>
         </div>
       </div>
     </section>
 
-    <!-- Selected Work -->
-    <section class="section section-alt" id="work">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">See For Yourself</h2>
-          <p class="section-sub">A few sites and products we’ve engineered from the ground up.</p>
-        </div>
+    <!-- What We Do (Signature Bento Blocks) -->
+    <section class="tb-container tb-section" id="services">
+      <div class="tb-section-head">
+        <h2 class="tb-display md">What We Do</h2>
+        <p class="tb-section-sub">End-to-end web and app engineering—from initial code to secure, scalable cloud
+          production.</p>
+      </div>
 
-        <div class="work-grid">
-          <article class="work-card">
-            <button type="button" class="work-thumb js-lightbox-trigger"
-              data-title="ClearQ"
-              data-url="https://www.getclearq.com/"
-              data-domain="getclearq.com"
-              data-img="assets/live_clearq.png"
-              data-desc="Full-stack web platform and frontend for an AI customer support desk."
-              aria-label="Preview ClearQ">
-              <img src="assets/live_clearq.png" alt="ClearQ screenshot" class="work-img" loading="lazy">
-            </button>
-            <div class="work-body">
-              <div class="work-meta">
-                <h3 class="work-title">ClearQ</h3>
-                <span class="work-domain">getclearq.com</span>
-              </div>
-              <p class="work-desc">Full-stack web platform and frontend for an AI customer support desk.</p>
-              <div class="work-actions">
-                <a href="https://www.getclearq.com/" target="_blank" rel="noopener noreferrer" class="work-link">
-                  Visit Live
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                </a>
-                <button type="button" class="work-preview-link js-lightbox-trigger"
-                  data-title="ClearQ"
-                  data-url="https://www.getclearq.com/"
-                  data-domain="getclearq.com"
-                  data-img="assets/live_clearq.png"
-                  data-desc="Full-stack web platform and frontend for an AI customer support desk.">
-                  Preview
-                </button>
-              </div>
-            </div>
-          </article>
+      <div class="tb-bento">
+        <article class="tb-block cat-dev w2">
+          <div class="tb-block-head">
+            <h3 class="tb-block-name">Web &amp; App Development</h3>
+            <span class="tb-block-count">01</span>
+          </div>
 
-          <article class="work-card">
-            <button type="button" class="work-thumb js-lightbox-trigger"
-              data-title="SayvSuite"
-              data-url="https://sayvsuite.com"
-              data-domain="sayvsuite.com"
-              data-img="assets/live_sayvsuite.png"
-              data-desc="Product site and web presence for a local-first desktop finance app."
-              aria-label="Preview SayvSuite">
-              <img src="assets/live_sayvsuite.png" alt="SayvSuite screenshot" class="work-img" loading="lazy">
-            </button>
-            <div class="work-body">
-              <div class="work-meta">
-                <h3 class="work-title">SayvSuite</h3>
-                <span class="work-domain">sayvsuite.com</span>
-              </div>
-              <p class="work-desc">Product site and web presence for a local-first desktop finance app.</p>
-              <div class="work-actions">
-                <a href="https://sayvsuite.com" target="_blank" rel="noopener noreferrer" class="work-link">
-                  Visit Live
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                </a>
-                <button type="button" class="work-preview-link js-lightbox-trigger"
-                  data-title="SayvSuite"
-                  data-url="https://sayvsuite.com"
-                  data-domain="sayvsuite.com"
-                  data-img="assets/live_sayvsuite.png"
-                  data-desc="Product site and web presence for a local-first desktop finance app.">
-                  Preview
-                </button>
-              </div>
-            </div>
-          </article>
+          <ul class="tb-tool-logos" aria-label="Web and app technologies">
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19"></rect>
+                <path d="M6.5 10.5h5.5M9.25 10.5V18" stroke-linecap="round"></path>
+                <path d="M18 11.5c-.4-.7-1.1-1-2-1-1.2 0-2 .6-2 1.6 0 1 .7 1.4 2 1.8 1.3.4 2 .9 2 2 0 1.2-1 2.1-2.4 2.1-1.1 0-2-.4-2.5-1.2"
+                  stroke-linecap="round"></path>
+              </svg>
+              <span>TS</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle>
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8"></ellipse>
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"></ellipse>
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"></ellipse>
+              </svg>
+              <span>React</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"></circle>
+                <path d="M8.5 16V8.5l8.8 11M15.5 8.5v4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <span>Next.js</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="7.5"></circle>
+                <path d="M12 2.2v2.3M12 19.5v2.3M2.2 12h2.3M19.5 12h2.3M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"></path>
+                <path d="M9.5 15.2V8.8h3.1a1.9 1.9 0 0 1 0 3.8H9.5m2.7 0 2.3 2.6"></path>
+              </svg>
+              <span>Rust</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                aria-hidden="true">
+                <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
+                <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(35 12 12)"></ellipse>
+                <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(-35 12 12)"></ellipse>
+                <circle cx="19" cy="7.5" r="1.3" fill="currentColor" stroke="none"></circle>
+                <circle cx="5" cy="16.5" r="1.3" fill="currentColor" stroke="none"></circle>
+              </svg>
+              <span>Electron</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M11.6 3 4.5 16.2l5.2 4.8L19.5 18 11.6 3Z"></path>
+                <path d="M11.6 3 9.7 21"></path>
+              </svg>
+              <span>Prisma</span>
+            </li>
+          </ul>
 
-          <article class="work-card">
-            <button type="button" class="work-thumb js-lightbox-trigger"
-              data-title="Perpetual Electric"
-              data-url="http://perpetualelectric.net/"
-              data-domain="perpetualelectric.net"
-              data-img="assets/live_perpetualelectric.png"
-              data-desc="Custom website and interactive solar calculator on managed cloud hosting."
-              aria-label="Preview Perpetual Electric">
-              <img src="assets/live_perpetualelectric.png" alt="Perpetual Electric screenshot" class="work-img"
-                loading="lazy">
-            </button>
-            <div class="work-body">
-              <div class="work-meta">
-                <h3 class="work-title">Perpetual Electric</h3>
-                <span class="work-domain">perpetualelectric.net</span>
-              </div>
-              <p class="work-desc">Custom website and interactive solar calculator on managed cloud hosting.</p>
-              <div class="work-actions">
-                <a href="http://perpetualelectric.net/" target="_blank" rel="noopener noreferrer" class="work-link">
-                  Visit Live
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    aria-hidden="true">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                </a>
-                <button type="button" class="work-preview-link js-lightbox-trigger"
-                  data-title="Perpetual Electric"
-                  data-url="http://perpetualelectric.net/"
-                  data-domain="perpetualelectric.net"
-                  data-img="assets/live_perpetualelectric.png"
-                  data-desc="Custom website and interactive solar calculator on managed cloud hosting.">
-                  Preview
-                </button>
-              </div>
+          <p class="tb-block-list">
+            High performing reliable applications. Maintained and built to last.
+          </p>
+        </article>
+
+        <article class="tb-block cat-cloud">
+          <div class="tb-block-head">
+            <h3 class="tb-block-name">Architecture &amp; Deployment</h3>
+            <span class="tb-block-count">02</span>
+          </div>
+
+          <ul class="tb-tool-logos" aria-label="Architecture and deployment tools">
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="6"></rect>
+                <rect x="3" y="14" width="18" height="6"></rect>
+                <circle cx="7" cy="7" r="0.8" fill="currentColor" stroke="none"></circle>
+                <circle cx="7" cy="17" r="0.8" fill="currentColor" stroke="none"></circle>
+              </svg>
+              <span>IaaS</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3c-2.5 0-4 2-4 4.8 0 1.4.4 2.5-.5 4.2-1 1.9-1.5 3.6-1.5 5 0 2.2 2.4 4 6 4s6-1.8 6-4c0-1.4-.5-3.1-1.5-5-.9-1.7-.5-2.8-.5-4.2C16 5 14.5 3 12 3Z"></path>
+                <circle cx="10.4" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
+                <circle cx="13.6" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
+                <path d="M10.5 9.6c.8.6 2.2.6 3 0"></path>
+              </svg>
+              <span>Linux</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="8" width="3" height="2.6"></rect>
+                <rect x="9.5" y="8" width="3" height="2.6"></rect>
+                <rect x="13" y="8" width="3" height="2.6"></rect>
+                <rect x="9.5" y="5" width="3" height="2.6"></rect>
+                <path d="M3 13h15.5c1.1 0 2-.3 2.7-1.1-.4-1.3-1.4-1.6-2.4-1.4-.3-1.1-1.2-1.8-2.2-2"></path>
+                <path d="M3 13c0 4 3 6.5 7.5 6.5 4.8 0 7.8-2.5 8.7-6.5"></path>
+              </svg>
+              <span>Docker</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="7" cy="6" r="2.2"></circle>
+                <circle cx="7" cy="18" r="2.2"></circle>
+                <circle cx="17" cy="10" r="2.2"></circle>
+                <path d="M7 8.2v7.6M17 12.2c0 2.8-2.5 4.2-7.8 5"></path>
+              </svg>
+              <span>Git</span>
+            </li>
+          </ul>
+
+          <p class="tb-block-list">
+            Automation, infrastructure, and seamless migrations to ensure a strong product launch.
+          </p>
+        </article>
+
+        <article class="tb-block cat-sec">
+          <div class="tb-block-head">
+            <h3 class="tb-block-name">Production Security &amp; Reliability</h3>
+            <span class="tb-block-count">03</span>
+          </div>
+
+          <ul class="tb-tool-logos" aria-label="Security and reliability capabilities">
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21s7-3.5 7-9V5.5L12 3 5 5.5V12c0 5.5 7 9 7 9Z"></path>
+                <path d="M8.5 10h7M8.5 13.5h7M12 10v3.5"></path>
+              </svg>
+              <span>WAF</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9.5" cy="8" r="3.5"></circle>
+                <path d="M3.5 19.5c.8-3.2 3.1-5 6-5s5.2 1.8 6 5"></path>
+                <path d="M17.5 11.5v5M15 14h5"></path>
+              </svg>
+              <span>IAM</span>
+            </li>
+            <li class="tb-tool-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="8.5" cy="12" r="4"></circle>
+                <path d="M12.5 12h8M17.5 12v3M20.5 12v2"></path>
+              </svg>
+              <span>SSO</span>
+            </li>
+          </ul>
+
+          <p class="tb-block-list">
+            Monitored, secured, and backed up to make sure your product and data stays where we put it.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- See For Yourself (Live Work) -->
+    <section class="tb-container tb-section" id="work">
+      <div class="tb-section-head">
+        <h2 class="tb-display md">See For Yourself</h2>
+        <p class="tb-section-sub">A few sites and products we’ve engineered from the ground up.</p>
+      </div>
+
+      <div class="tb-work-grid">
+        <article class="tb-work-card">
+          <div class="tb-work-bar">
+            <span class="tb-work-bar-left">
+              <span class="tb-swatch swatch-dev" aria-hidden="true"></span>
+              <span class="tb-work-domain">getclearq.com</span>
+            </span>
+            <span class="tb-eyebrow">Live</span>
+          </div>
+          <button type="button" class="tb-work-thumb js-lightbox-trigger"
+            data-title="ClearQ"
+            data-url="https://www.getclearq.com/"
+            data-domain="getclearq.com"
+            data-img="assets/live_clearq.png"
+            data-desc="Full-stack web platform and frontend for an AI customer support desk."
+            aria-label="Preview ClearQ">
+            <img src="assets/live_clearq.png" alt="ClearQ screenshot" class="tb-work-img" loading="lazy">
+          </button>
+          <div class="tb-work-body">
+            <h3 class="tb-work-title">ClearQ</h3>
+            <p class="tb-work-desc">Full-stack web platform and frontend for an AI customer support desk.</p>
+            <div class="tb-work-actions">
+              <a href="https://www.getclearq.com/" target="_blank" rel="noopener noreferrer" class="tb-arrow-link">
+                Visit Live
+              </a>
+              <button type="button" class="btn tb-preview-btn js-lightbox-trigger"
+                data-title="ClearQ"
+                data-url="https://www.getclearq.com/"
+                data-domain="getclearq.com"
+                data-img="assets/live_clearq.png"
+                data-desc="Full-stack web platform and frontend for an AI customer support desk.">
+                Preview
+              </button>
             </div>
-          </article>
-        </div>
+          </div>
+        </article>
+
+        <article class="tb-work-card">
+          <div class="tb-work-bar">
+            <span class="tb-work-bar-left">
+              <span class="tb-swatch swatch-cloud" aria-hidden="true"></span>
+              <span class="tb-work-domain">SayvSuite</span>
+            </span>
+            <span class="tb-eyebrow">Preview</span>
+          </div>
+          <button type="button" class="tb-work-thumb js-lightbox-trigger"
+            data-title="SayvSuite"
+            data-img="assets/live_sayvsuite.png"
+            data-desc="Product site and web presence for a local-first desktop finance app."
+            aria-label="Preview SayvSuite">
+            <img src="assets/live_sayvsuite.png" alt="SayvSuite screenshot" class="tb-work-img" loading="lazy">
+          </button>
+          <div class="tb-work-body">
+            <h3 class="tb-work-title">SayvSuite</h3>
+            <p class="tb-work-desc">Product site and web presence for a local-first desktop finance app.</p>
+            <div class="tb-work-actions">
+              <button type="button" class="btn tb-preview-btn js-lightbox-trigger"
+                data-title="SayvSuite"
+                data-img="assets/live_sayvsuite.png"
+                data-desc="Product site and web presence for a local-first desktop finance app.">
+                Preview
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tb-work-card">
+          <div class="tb-work-bar">
+            <span class="tb-work-bar-left">
+              <span class="tb-swatch swatch-sec" aria-hidden="true"></span>
+              <span class="tb-work-domain">Perpetual Electric</span>
+            </span>
+            <span class="tb-eyebrow">Preview</span>
+          </div>
+          <button type="button" class="tb-work-thumb js-lightbox-trigger"
+            data-title="Perpetual Electric"
+            data-img="assets/live_perpetualelectric.png"
+            data-desc="Custom website and interactive solar calculator on managed cloud hosting."
+            aria-label="Preview Perpetual Electric">
+            <img src="assets/live_perpetualelectric.png" alt="Perpetual Electric screenshot" class="tb-work-img"
+              loading="lazy">
+          </button>
+          <div class="tb-work-body">
+            <h3 class="tb-work-title">Perpetual Electric</h3>
+            <p class="tb-work-desc">Custom website and interactive solar calculator on managed cloud hosting.</p>
+            <div class="tb-work-actions">
+              <button type="button" class="btn tb-preview-btn js-lightbox-trigger"
+                data-title="Perpetual Electric"
+                data-img="assets/live_perpetualelectric.png"
+                data-desc="Custom website and interactive solar calculator on managed cloud hosting.">
+                Preview
+              </button>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- About -->
-    <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="about-copy">
-          <h2 class="section-title">Modest Team. Solid engineering.</h2>
-          <p class="about-p">
+    <section class="tb-container tb-section" id="about">
+      <div class="tb-about-grid">
+        <div class="tb-about-copy">
+          <h2 class="tb-display md">Modest Team.<br>Solid engineering.</h2>
+          <p class="tb-about-p">
             No account managers, no agency runaround, and no long-term lock-in. Whether it’s a new product build, a site
             overhaul, or taking an existing app to production, you work directly with the engineers writing the code.
           </p>
-          <div class="about-actions">
-            <a href="#contact" class="btn btn-white js-open-modal">Get in Touch</a>
-          </div>
+          <a href="#contact" class="btn primary tb-btn-lg js-open-modal">Get in Touch</a>
         </div>
 
-        <div class="about-points">
-          <div class="point-card">
+        <div class="tb-ruled">
+          <div class="tb-ruled-item">
+            <span class="tb-eyebrow">01</span>
             <h3>Launch or scale</h3>
             <p>Start with a single build or product launch—or keep us on to ship new features.</p>
           </div>
-          <div class="point-card">
+          <div class="tb-ruled-item">
+            <span class="tb-eyebrow">02</span>
             <h3>100% remote</h3>
             <p>Development, cloud architecture, and deployments handled seamlessly without agency overhead.</p>
           </div>
-          <div class="point-card">
+          <div class="tb-ruled-item">
+            <span class="tb-eyebrow">03</span>
             <h3>Yours to keep</h3>
             <p>Your code repositories, domains, and AWS, Azure, or GCP accounts always stay in your name.</p>
           </div>
@@ -379,33 +502,26 @@
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="#" class="brand">
-            <span class="brand-name">Tundra <span>Tech</span></span>
-          </a>
-          <p class="footer-tagline">Remote full-stack web, app, and cloud product engineering.</p>
-        </div>
-
-        <ul class="footer-nav">
-          <li><a href="#services">What We Do</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact" class="js-open-modal">Get in Touch</a></li>
-        </ul>
+  <!-- Inverted Ink Footer -->
+  <footer class="tb-footer">
+    <div class="tb-container tb-footer-inner">
+      <div class="tb-footer-brand">
+        <a href="#" class="tb-wordmark">Tundra<span class="tb-brand-accent">Tech</span></a>
+        <p>Remote full-stack web, app, and cloud product engineering.</p>
+        <p class="tb-footer-copy">&copy; 2026 Tundra Tech. All rights reserved.</p>
       </div>
 
-      <div class="footer-bottom">
-        <span>&copy; 2026 Tundra Tech. All rights reserved.</span>
-        <div class="footer-legal">
-          <a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Policy</a>
-          <span aria-hidden="true">&middot;</span>
-          <a href="#" class="js-open-terms" id="footer-terms-link">End User Agreement</a>
-        </div>
-      </div>
+      <nav aria-label="Sections">
+        <a href="#services">What We Do</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="js-open-modal">Get in Touch</a>
+      </nav>
+
+      <nav aria-label="Legal">
+        <a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Policy</a>
+        <a href="#" class="js-open-terms" id="footer-terms-link">End User Agreement</a>
+      </nav>
     </div>
   </footer>
 
@@ -414,10 +530,10 @@
     hidden>
     <div class="modal-panel">
       <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
-      <h2 class="modal-title" id="modal-heading">Get in Touch</h2>
+      <h2 class="tb-display sm modal-title" id="modal-heading">Get in Touch</h2>
       <p class="modal-sub">Tell us what you're building and we’ll reply within a business day.</p>
 
-      <form id="modal-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <form id="modal-form" class="tb-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
         <!-- Public Web3Forms form routing identifier -->
         <input type="hidden" id="form-access-key" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
         <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
@@ -425,31 +541,28 @@
         <input type="text" name="_gotcha" id="modal-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
           aria-hidden="true">
 
-        <div class="field">
-          <label for="form-name" class="field-label">Name *</label>
-          <input type="text" name="name" id="form-name" class="input" placeholder="Your name" autocomplete="name"
-            required>
+        <div class="tb-field">
+          <label for="form-name" class="tb-label">Name *</label>
+          <input type="text" name="name" id="form-name" placeholder="Your name" autocomplete="name" required>
         </div>
 
-        <div class="field">
-          <label for="form-email" class="field-label">Email *</label>
-          <input type="email" name="email" id="form-email" class="input" placeholder="you@company.com"
-            autocomplete="email" required>
+        <div class="tb-field">
+          <label for="form-email" class="tb-label">Email *</label>
+          <input type="email" name="email" id="form-email" placeholder="you@company.com" autocomplete="email" required>
         </div>
 
-        <div class="field">
-          <label for="form-website" class="field-label">Company or Site</label>
-          <input type="text" name="website" id="form-website" class="input" placeholder="Optional"
-            autocomplete="organization">
+        <div class="tb-field">
+          <label for="form-website" class="tb-label">Company or Site</label>
+          <input type="text" name="website" id="form-website" placeholder="Optional" autocomplete="organization">
         </div>
 
-        <div class="field">
-          <label for="form-message" class="field-label">What are you working on? *</label>
-          <textarea name="message" id="form-message" class="input textarea"
+        <div class="tb-field">
+          <label for="form-message" class="tb-label">What are you working on? *</label>
+          <textarea name="message" id="form-message"
             placeholder="Website, web or desktop app, cloud architecture, or product launch..." required></textarea>
         </div>
 
-        <button type="submit" class="btn btn-accent btn-full" id="modal-submit-btn">Send Message</button>
+        <button type="submit" class="btn primary tb-btn-lg tb-btn-full" id="modal-submit-btn">Send Message</button>
         <p class="form-status" id="modal-form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -466,14 +579,14 @@
       </div>
       <div class="lightbox-footer">
         <div>
-          <h2 class="lightbox-title" id="lightbox-title">Project</h2>
+          <h2 class="tb-display sm lightbox-title" id="lightbox-title">Project</h2>
           <p class="lightbox-desc" id="lightbox-desc"></p>
         </div>
         <div class="lightbox-actions">
-          <a href="#" id="lightbox-live-link" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">
-            Visit Live
+          <a href="#" id="lightbox-live-link" target="_blank" rel="noopener noreferrer" class="btn primary">
+            Visit Live &rarr;
           </a>
-          <button type="button" class="btn btn-ghost btn-sm js-open-modal js-close-lightbox">
+          <button type="button" class="btn js-open-modal js-close-lightbox">
             Get in Touch
           </button>
         </div>
@@ -486,7 +599,7 @@
     aria-labelledby="privacy-modal-title" hidden>
     <div class="modal-panel legal-panel">
       <button type="button" class="modal-close" id="privacy-modal-close" aria-label="Close privacy policy">&times;</button>
-      <h2 class="modal-title" id="privacy-modal-title">Privacy Policy</h2>
+      <h2 class="tb-display sm modal-title" id="privacy-modal-title">Privacy Policy</h2>
       <p class="modal-sub">Last updated: August 2026</p>
 
       <div class="legal-body">
@@ -516,7 +629,7 @@
       </div>
 
       <div class="legal-footer">
-        <button type="button" class="btn btn-ghost btn-full js-close-privacy">Close</button>
+        <button type="button" class="btn tb-btn-full js-close-privacy">Close</button>
       </div>
     </div>
   </div>
@@ -526,7 +639,7 @@
     hidden>
     <div class="modal-panel legal-panel">
       <button type="button" class="modal-close" id="terms-modal-close" aria-label="Close terms">&times;</button>
-      <h2 class="modal-title" id="terms-modal-title">End User Agreement</h2>
+      <h2 class="tb-display sm modal-title" id="terms-modal-title">End User Agreement</h2>
       <p class="modal-sub">Last updated: August 2026</p>
 
       <div class="legal-body">
@@ -563,7 +676,7 @@
       </div>
 
       <div class="legal-footer">
-        <button type="button" class="btn btn-ghost btn-full js-close-terms">Close</button>
+        <button type="button" class="btn tb-btn-full js-close-terms">Close</button>
       </div>
     </div>
   </div>
