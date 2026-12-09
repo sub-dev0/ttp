@@ -633,16 +633,75 @@ textarea {
   gap: 6px;
   padding: 5px 9px;
   border: 1.5px solid currentColor;
+  border-radius: 0;
   background: var(--cat-chip-bg);
+  color: inherit;
   font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.tb-tool-chip:hover,
+.tb-tool-chip:focus-visible {
+  transform: translate(-1px, -1px);
+  outline: none;
+  box-shadow: 2px 2px 0 currentColor;
+}
+
+.tb-tool-chip.is-active {
+  background: var(--cat-block-ink);
+  color: var(--cat-block);
+  border-color: var(--cat-block-ink);
 }
 
 .tb-tool-chip svg {
   flex: none;
+}
+
+/* Tool / Acronym Explainer Comment Box */
+.tb-tool-comment {
+  margin-top: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  border: var(--control-border-w) solid var(--color-text);
+  background: var(--color-surface);
+  box-shadow: var(--tb-offset);
+}
+
+.tb-tool-comment-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-2);
+  border-bottom: var(--border-w) solid var(--color-text);
+}
+
+.tb-tool-comment-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.tb-tool-comment-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.tb-tool-comment-desc {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text-2);
+  line-height: 1.5;
 }
 
 .tb-block-list {

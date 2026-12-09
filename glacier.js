@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   initThemeScheme();
   initHeaderNavigation();
+  initToolGlossary();
   initModals();
   initProjectLightbox();
   initContactForms();
@@ -107,6 +108,49 @@ function initArchiveRestriction() {
     document.body.replaceChildren(overlay);
   }
   return true;
+}
+
+/* Tool & Acronym Explainer Comment Box */
+function initToolGlossary() {
+  const chips = document.querySelectorAll('.js-tool-tip');
+  const titleEl = document.getElementById('tool-comment-title');
+  const descEl = document.getElementById('tool-comment-desc');
+  const swatchEl = document.getElementById('tool-comment-swatch');
+
+  if (!chips.length || !titleEl || !descEl) return;
+
+  const allowedSwatches = {
+    dev: 'swatch-dev',
+    cloud: 'swatch-cloud',
+    sec: 'swatch-sec'
+  };
+
+  function showTool(chip) {
+    const term = chip.getAttribute('data-term') || '';
+    const full = chip.getAttribute('data-full') || term;
+    const desc = chip.getAttribute('data-desc') || '';
+    const cat = chip.getAttribute('data-cat') || 'dev';
+
+    chips.forEach((btn) => {
+      const active = btn === chip;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    titleEl.textContent = full !== term ? `${term} — ${full}` : full;
+    descEl.textContent = desc;
+
+    if (swatchEl) {
+      swatchEl.className = `tb-swatch ${allowedSwatches[cat] || 'swatch-dev'}`;
+    }
+  }
+
+  chips.forEach((chip) => {
+    chip.setAttribute('aria-pressed', 'false');
+    chip.addEventListener('mouseenter', () => showTool(chip));
+    chip.addEventListener('focus', () => showTool(chip));
+    chip.addEventListener('click', () => showTool(chip));
+  });
 }
 
 /* Header & Mobile Navigation */

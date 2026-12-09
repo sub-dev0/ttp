@@ -204,61 +204,85 @@
           </div>
 
           <ul class="tb-tool-logos" aria-label="Web and app technologies">
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                aria-hidden="true">
-                <rect x="2.5" y="2.5" width="19" height="19"></rect>
-                <path d="M6.5 10.5h5.5M9.25 10.5V18" stroke-linecap="round"></path>
-                <path d="M18 11.5c-.4-.7-1.1-1-2-1-1.2 0-2 .6-2 1.6 0 1 .7 1.4 2 1.8 1.3.4 2 .9 2 2 0 1.2-1 2.1-2.4 2.1-1.1 0-2-.4-2.5-1.2"
-                  stroke-linecap="round"></path>
-              </svg>
-              <span>TS</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="TS"
+                data-full="TypeScript"
+                data-desc="JavaScript with built-in type safety that catches bugs before code ever reaches your users.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="19" height="19"></rect>
+                  <path d="M6.5 10.5h5.5M9.25 10.5V18" stroke-linecap="round"></path>
+                  <path d="M18 11.5c-.4-.7-1.1-1-2-1-1.2 0-2 .6-2 1.6 0 1 .7 1.4 2 1.8 1.3.4 2 .9 2 2 0 1.2-1 2.1-2.4 2.1-1.1 0-2-.4-2.5-1.2"
+                    stroke-linecap="round"></path>
+                </svg>
+                <span>TS</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
-                aria-hidden="true">
-                <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle>
-                <ellipse cx="12" cy="12" rx="9.5" ry="3.8"></ellipse>
-                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"></ellipse>
-                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"></ellipse>
-              </svg>
-              <span>React</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="React"
+                data-full="React"
+                data-desc="A widely used interface library for building fast, interactive websites and web apps.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle>
+                  <ellipse cx="12" cy="12" rx="9.5" ry="3.8"></ellipse>
+                  <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"></ellipse>
+                  <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"></ellipse>
+                </svg>
+                <span>React</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                aria-hidden="true">
-                <circle cx="12" cy="12" r="9.5"></circle>
-                <path d="M8.5 16V8.5l8.8 11M15.5 8.5v4.5" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-              <span>Next.js</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Next.js"
+                data-full="Next.js"
+                data-desc="A modern React framework for production web apps—built for fast page loads, routing, and SEO.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5"></circle>
+                  <path d="M8.5 16V8.5l8.8 11M15.5 8.5v4.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Next.js</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="7.5"></circle>
-                <path d="M12 2.2v2.3M12 19.5v2.3M2.2 12h2.3M19.5 12h2.3M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"></path>
-                <path d="M9.5 15.2V8.8h3.1a1.9 1.9 0 0 1 0 3.8H9.5m2.7 0 2.3 2.6"></path>
-              </svg>
-              <span>Rust</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Rust"
+                data-full="Rust"
+                data-desc="A high-performance, memory-safe language used for fast, reliable backend and desktop software.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="7.5"></circle>
+                  <path d="M12 2.2v2.3M12 19.5v2.3M2.2 12h2.3M19.5 12h2.3M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"></path>
+                  <path d="M9.5 15.2V8.8h3.1a1.9 1.9 0 0 1 0 3.8H9.5m2.7 0 2.3 2.6"></path>
+                </svg>
+                <span>Rust</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                aria-hidden="true">
-                <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
-                <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(35 12 12)"></ellipse>
-                <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(-35 12 12)"></ellipse>
-                <circle cx="19" cy="7.5" r="1.3" fill="currentColor" stroke="none"></circle>
-                <circle cx="5" cy="16.5" r="1.3" fill="currentColor" stroke="none"></circle>
-              </svg>
-              <span>Electron</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Electron"
+                data-full="Electron"
+                data-desc="A framework for building cross-platform desktop apps for Windows, macOS, and Linux from one codebase.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                  aria-hidden="true">
+                  <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
+                  <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(35 12 12)"></ellipse>
+                  <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(-35 12 12)"></ellipse>
+                  <circle cx="19" cy="7.5" r="1.3" fill="currentColor" stroke="none"></circle>
+                  <circle cx="5" cy="16.5" r="1.3" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <span>Electron</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linejoin="round" aria-hidden="true">
-                <path d="M11.6 3 4.5 16.2l5.2 4.8L19.5 18 11.6 3Z"></path>
-                <path d="M11.6 3 9.7 21"></path>
-              </svg>
-              <span>Prisma</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Prisma"
+                data-full="Prisma"
+                data-desc="A modern database toolkit that keeps application data structured, type-safe, and easy to evolve.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11.6 3 4.5 16.2l5.2 4.8L19.5 18 11.6 3Z"></path>
+                  <path d="M11.6 3 9.7 21"></path>
+                </svg>
+                <span>Prisma</span>
+              </button>
             </li>
           </ul>
 
@@ -274,47 +298,63 @@
           </div>
 
           <ul class="tb-tool-logos" aria-label="Architecture and deployment tools">
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="6"></rect>
-                <rect x="3" y="14" width="18" height="6"></rect>
-                <circle cx="7" cy="7" r="0.8" fill="currentColor" stroke="none"></circle>
-                <circle cx="7" cy="17" r="0.8" fill="currentColor" stroke="none"></circle>
-              </svg>
-              <span>IaaS</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="IaaS"
+                data-full="Infrastructure as a Service"
+                data-desc="On-demand cloud servers, storage, and networking (AWS, Azure, GCP) without buying physical hardware.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="6"></rect>
+                  <rect x="3" y="14" width="18" height="6"></rect>
+                  <circle cx="7" cy="7" r="0.8" fill="currentColor" stroke="none"></circle>
+                  <circle cx="7" cy="17" r="0.8" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <span>IaaS</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3c-2.5 0-4 2-4 4.8 0 1.4.4 2.5-.5 4.2-1 1.9-1.5 3.6-1.5 5 0 2.2 2.4 4 6 4s6-1.8 6-4c0-1.4-.5-3.1-1.5-5-.9-1.7-.5-2.8-.5-4.2C16 5 14.5 3 12 3Z"></path>
-                <circle cx="10.4" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
-                <circle cx="13.6" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
-                <path d="M10.5 9.6c.8.6 2.2.6 3 0"></path>
-              </svg>
-              <span>Linux</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="Linux"
+                data-full="Linux"
+                data-desc="The stable, open-source operating system powering the vast majority of modern cloud servers.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3c-2.5 0-4 2-4 4.8 0 1.4.4 2.5-.5 4.2-1 1.9-1.5 3.6-1.5 5 0 2.2 2.4 4 6 4s6-1.8 6-4c0-1.4-.5-3.1-1.5-5-.9-1.7-.5-2.8-.5-4.2C16 5 14.5 3 12 3Z"></path>
+                  <circle cx="10.4" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
+                  <circle cx="13.6" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
+                  <path d="M10.5 9.6c.8.6 2.2.6 3 0"></path>
+                </svg>
+                <span>Linux</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="6" y="8" width="3" height="2.6"></rect>
-                <rect x="9.5" y="8" width="3" height="2.6"></rect>
-                <rect x="13" y="8" width="3" height="2.6"></rect>
-                <rect x="9.5" y="5" width="3" height="2.6"></rect>
-                <path d="M3 13h15.5c1.1 0 2-.3 2.7-1.1-.4-1.3-1.4-1.6-2.4-1.4-.3-1.1-1.2-1.8-2.2-2"></path>
-                <path d="M3 13c0 4 3 6.5 7.5 6.5 4.8 0 7.8-2.5 8.7-6.5"></path>
-              </svg>
-              <span>Docker</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="Docker"
+                data-full="Docker"
+                data-desc="Packages an app and everything it needs into portable containers so it runs identically everywhere.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="6" y="8" width="3" height="2.6"></rect>
+                  <rect x="9.5" y="8" width="3" height="2.6"></rect>
+                  <rect x="13" y="8" width="3" height="2.6"></rect>
+                  <rect x="9.5" y="5" width="3" height="2.6"></rect>
+                  <path d="M3 13h15.5c1.1 0 2-.3 2.7-1.1-.4-1.3-1.4-1.6-2.4-1.4-.3-1.1-1.2-1.8-2.2-2"></path>
+                  <path d="M3 13c0 4 3 6.5 7.5 6.5 4.8 0 7.8-2.5 8.7-6.5"></path>
+                </svg>
+                <span>Docker</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="7" cy="6" r="2.2"></circle>
-                <circle cx="7" cy="18" r="2.2"></circle>
-                <circle cx="17" cy="10" r="2.2"></circle>
-                <path d="M7 8.2v7.6M17 12.2c0 2.8-2.5 4.2-7.8 5"></path>
-              </svg>
-              <span>Git</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="Git"
+                data-full="Git"
+                data-desc="Version control that tracks every code change safely, making collaboration and rollbacks effortless.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="7" cy="6" r="2.2"></circle>
+                  <circle cx="7" cy="18" r="2.2"></circle>
+                  <circle cx="17" cy="10" r="2.2"></circle>
+                  <path d="M7 8.2v7.6M17 12.2c0 2.8-2.5 4.2-7.8 5"></path>
+                </svg>
+                <span>Git</span>
+              </button>
             </li>
           </ul>
 
@@ -330,30 +370,42 @@
           </div>
 
           <ul class="tb-tool-logos" aria-label="Security and reliability capabilities">
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 21s7-3.5 7-9V5.5L12 3 5 5.5V12c0 5.5 7 9 7 9Z"></path>
-                <path d="M8.5 10h7M8.5 13.5h7M12 10v3.5"></path>
-              </svg>
-              <span>WAF</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="sec" data-term="WAF"
+                data-full="Web Application Firewall"
+                data-desc="Filters incoming web traffic to block bots, attacks, and malicious requests before they hit your app.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 21s7-3.5 7-9V5.5L12 3 5 5.5V12c0 5.5 7 9 7 9Z"></path>
+                  <path d="M8.5 10h7M8.5 13.5h7M12 10v3.5"></path>
+                </svg>
+                <span>WAF</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="9.5" cy="8" r="3.5"></circle>
-                <path d="M3.5 19.5c.8-3.2 3.1-5 6-5s5.2 1.8 6 5"></path>
-                <path d="M17.5 11.5v5M15 14h5"></path>
-              </svg>
-              <span>IAM</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="sec" data-term="IAM"
+                data-full="Identity &amp; Access Management"
+                data-desc="Controls exactly who—and which services—can access your cloud resources, following least-privilege rules.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="9.5" cy="8" r="3.5"></circle>
+                  <path d="M3.5 19.5c.8-3.2 3.1-5 6-5s5.2 1.8 6 5"></path>
+                  <path d="M17.5 11.5v5M15 14h5"></path>
+                </svg>
+                <span>IAM</span>
+              </button>
             </li>
-            <li class="tb-tool-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="8.5" cy="12" r="4"></circle>
-                <path d="M12.5 12h8M17.5 12v3M20.5 12v2"></path>
-              </svg>
-              <span>SSO</span>
+            <li>
+              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="sec" data-term="SSO"
+                data-full="Single Sign-On"
+                data-desc="Lets your team sign into multiple apps securely with one trusted login instead of juggling passwords.">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="8.5" cy="12" r="4"></circle>
+                  <path d="M12.5 12h8M17.5 12v3M20.5 12v2"></path>
+                </svg>
+                <span>SSO</span>
+              </button>
             </li>
           </ul>
 
@@ -361,6 +413,20 @@
             Monitored, secured, and backed up to make sure your product and data stays where we put it.
           </p>
         </article>
+      </div>
+
+      <!-- Tool / Acronym Explainer Comment Box -->
+      <div class="tb-tool-comment" id="tool-comment-box" role="status" aria-live="polite">
+        <div class="tb-tool-comment-head">
+          <span class="tb-tool-comment-title-wrap">
+            <span class="tb-swatch swatch-dev" id="tool-comment-swatch" aria-hidden="true"></span>
+            <strong class="tb-tool-comment-title" id="tool-comment-title">Quick Glossary</strong>
+          </span>
+          <span class="tb-eyebrow">Hover or click any tool above</span>
+        </div>
+        <p class="tb-tool-comment-desc" id="tool-comment-desc">
+          Not sure what an acronym or tool does? Hover or click any badge above for a plain-English explanation.
+        </p>
       </div>
     </section>
 
