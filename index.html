@@ -4,37 +4,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Tundra Tech — Remote Full-Stack Web, App & Cloud Product Engineering. We design and build fast websites, web apps, and desktop software—plus the cloud architecture, security, and deployments to run them reliably at scale.">
-
-  <!-- Archiving Restriction Meta Tags -->
-  <!-- Note: Remove "noindex, nofollow" below when you want Google Search to index this page. -->
   <meta name="robots" content="noarchive, noindex, nofollow, noimageindex">
-  <meta name="ia_archiver" content="noarchive, disallow">
-  <meta name="archive.org_bot" content="noarchive">
-  <meta name="wayback-bot" content="noarchive">
 
-  <!-- Strict Content Security Policy (no unsafe-inline or unsafe-eval) -->
+  <!-- Strict Content Security Policy -->
   <!-- TODO(security): Configure HTTP response headers at the hosting/CDN edge for X-Frame-Options: DENY, CSP frame-ancestors 'none', Strict-Transport-Security, and X-Content-Type-Options: nosniff. -->
   <meta http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' https://cdn.counter.dev; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://cdn.counter.dev https://counter.dev; form-action 'self' https://api.web3forms.com; object-src 'none'; base-uri 'self';">
+    content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self';">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
 
-  <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0f0f0d" media="(prefers-color-scheme: dark)">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Tundra Tech — Remote Full-Stack Web, App &amp; Cloud Product Engineering">
-  <meta property="og:description"
-    content="Tundra Tech — Remote Full-Stack Web, App & Cloud Product Engineering.">
-  <title>Tundra Tech — Remote Full-Stack Web, App &amp; Cloud Product Engineering</title>
+  <title>Tundra Commons</title>
 
-  <!-- Typography Stack: Space Grotesk, Inter, Geist Mono -->
+  <!-- Vintage Broadsheet Typography: Playfair Display, Newsreader, IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
@@ -43,715 +29,233 @@
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <!-- Header -->
-  <header class="tb-container tb-header" id="site-header">
-    <a href="#" class="tb-wordmark" id="nav-brand" aria-label="TundraTech home">
-      Tundra<span class="tb-brand-accent">Tech</span>
-    </a>
+  <!-- Vintage Broadsheet Masthead -->
+  <header class="paper-masthead" id="site-header">
+    <div class="paper-container">
+      <div class="masthead-top">
+        <div class="masthead-ear">
+          <span>FREE FOREVER</span>
+          <span>OPEN SOURCE</span>
+        </div>
 
-    <nav class="tb-nav" id="nav-list" aria-label="Main">
-      <a href="#services" class="nav-link">What We Do</a>
-      <a href="#work" class="nav-link">Work</a>
-      <a href="#about" class="nav-link">About</a>
-    </nav>
+        <a href="#" class="masthead-title" id="nav-brand" aria-label="Tundra Commons home">
+          <span class="masthead-wordmark">Tundra Commons</span>
+          <span class="masthead-motto">Grassroots Linux &amp; Free Software Stewardship</span>
+        </a>
 
-    <span class="tb-push"></span>
+        <div class="masthead-ear masthead-ear-right">
+          <span>PUBLIC BENEFIT</span>
+          <span>ZERO TRACKING</span>
+        </div>
+      </div>
 
-    <div class="tb-header-actions">
-      <button type="button" class="btn tb-scheme-btn" id="scheme-toggle" aria-label="Toggle light and dark theme"
-        aria-pressed="false">
-        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-          stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-        </svg>
-        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-          stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-        </svg>
-        <span class="tb-scheme-label" id="scheme-label">Dark</span>
-      </button>
+      <div class="masthead-bar">
+        <nav class="paper-nav" id="nav-list" aria-label="Main">
+          <a href="#lead" class="nav-link">Front Page</a>
+          <a href="#charter" class="nav-link">Charter</a>
+        </nav>
 
-      <a href="#contact" class="btn primary js-open-modal" id="nav-cta">Get in Touch</a>
+        <div class="masthead-actions">
+          <button type="button" class="paper-btn paper-btn-quiet" id="scheme-toggle"
+            aria-label="Toggle newsprint and night edition theme" aria-pressed="false">
+            <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <span class="scheme-label" id="scheme-label">Night Ink</span>
+          </button>
 
-      <button type="button" class="btn tb-mobile-toggle" id="mobile-toggle" aria-label="Toggle menu"
-        aria-expanded="false" aria-controls="nav-list">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-          stroke-linecap="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
+          <button type="button" class="paper-btn mobile-toggle" id="mobile-toggle" aria-label="Toggle menu"
+            aria-expanded="false" aria-controls="nav-list">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero -->
-    <section class="tb-container tb-hero" id="hero">
-      <div class="tb-hero-copy">
-        <span class="tb-eyebrow tb-hero-eyebrow">Development Operations 100% Remote</span>
+    <!-- Front-Page Lead Story -->
+    <section class="paper-container front-page" id="lead">
+      <p class="kicker">Open-Source Commons &middot; Community-Owned &amp; Volunteer-Run</p>
 
-        <h1 class="tb-display xl">
-          Chill Out.<br>
-          We’ll Take It<br>
-          from Here<span class="tb-brand-accent">.</span>
-        </h1>
+      <h1 class="headline-xl">Free Software, Built in the Open.</h1>
 
-        <p class="tb-hero-note">
-          As End-End Product Engineers, we design and build cutting edge scalable applications and software. We handle
-          the entire process from code-deploy-secure.
+      <p class="headline-deck">
+        A modest, grassroots Linux and Free/Open-Source Software collective stewarding open code and plain-language
+        knowledge for the public benefit.
+      </p>
+
+      <div class="news-columns">
+        <p class="dropcap">
+          Tundra Commons is a quiet, independent gathering dedicated to Linux and free software. We care about simple,
+          dependable tools that anyone can read, inspect, share, and keep running without asking permission from a
+          vendor.
         </p>
-
-        <div class="tb-hero-actions">
-          <a href="#work" class="btn primary tb-btn-lg" id="hero-primary-cta">
-            See Our Work
-            <span aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#services" class="btn tb-btn-lg" id="hero-secondary-cta">What We Do</a>
-        </div>
-      </div>
-
-      <!-- Direct Contact Card -->
-      <aside class="tb-hero-side" id="contact-card" aria-labelledby="contact-card-heading">
-        <div class="tb-panel">
-          <div class="tb-panel-head">
-            <h2 class="tb-display sm" id="contact-card-heading">Start a conversation</h2>
-            <p class="tb-panel-sub">Tell us what you're building and we’ll reply within a business day.</p>
-          </div>
-
-          <form id="hero-contact-form" class="tb-form" action="https://api.web3forms.com/submit" method="POST"
-            novalidate>
-            <!-- Public Web3Forms form routing identifier -->
-            <input type="hidden" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
-            <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
-            <input type="hidden" name="from_name" value="Tundra Tech Website">
-            <input type="text" name="_gotcha" id="hero-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
-              aria-hidden="true">
-
-            <div class="tb-form-row">
-              <div class="tb-field">
-                <label for="hero-form-name" class="tb-label">Name *</label>
-                <input type="text" name="name" id="hero-form-name" placeholder="Your name" autocomplete="name" required>
-              </div>
-              <div class="tb-field">
-                <label for="hero-form-email" class="tb-label">Email *</label>
-                <input type="email" name="email" id="hero-form-email" placeholder="you@company.com" autocomplete="email"
-                  required>
-              </div>
-            </div>
-
-            <div class="tb-form-row">
-              <div class="tb-field">
-                <label for="hero-form-website" class="tb-label">Company or Site</label>
-                <input type="text" name="website" id="hero-form-website" placeholder="Optional"
-                  autocomplete="organization">
-              </div>
-              <div class="tb-field">
-                <label for="hero-form-phone" class="tb-label">Phone</label>
-                <input type="tel" name="phone" id="hero-form-phone" placeholder="Optional" autocomplete="tel">
-              </div>
-            </div>
-
-            <div class="tb-field">
-              <label for="hero-form-message" class="tb-label">What are you working on? *</label>
-              <textarea name="message" id="hero-form-message"
-                placeholder="Website, web or desktop app, cloud architecture, or product launch..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn primary tb-btn-lg tb-btn-full" id="hero-submit-btn">Send Message</button>
-            <p class="form-status" id="hero-form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </aside>
-    </section>
-
-    <!-- Stack Stat Tiles -->
-    <section class="tb-container tb-section tb-section-tight" aria-label="Core stack">
-      <div class="tb-stats">
-        <div class="tb-stat ink">
-          <span class="tb-eyebrow">Stack</span>
-          <b>Front &amp; Backend</b>
-        </div>
-        <div class="tb-stat">
-          <span class="tb-eyebrow">Stack</span>
-          <b>Modern Frameworks</b>
-        </div>
-        <div class="tb-stat">
-          <span class="tb-eyebrow">Stack</span>
-          <b>Cloud Compute</b>
-        </div>
-        <div class="tb-stat">
-          <span class="tb-eyebrow">Stack</span>
-          <b>Reliable Code</b>
-        </div>
-      </div>
-    </section>
-
-    <!-- What We Do (Signature Bento Blocks) -->
-    <section class="tb-container tb-section" id="services">
-      <div class="tb-section-head">
-        <h2 class="tb-display md">What We Do</h2>
-        <p class="tb-section-sub">End-to-end web and app engineering—from initial code to secure, scalable cloud
-          production.</p>
-      </div>
-
-      <div class="tb-bento">
-        <article class="tb-block cat-dev w2">
-          <div class="tb-block-head">
-            <h3 class="tb-block-name">Web &amp; App Development</h3>
-            <span class="tb-block-count">01</span>
-          </div>
-
-          <ul class="tb-tool-logos" aria-label="Web and app technologies">
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="TS"
-                data-full="TypeScript"
-                data-desc="JavaScript with built-in type safety that catches bugs before code ever reaches your users.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  aria-hidden="true">
-                  <rect x="2.5" y="2.5" width="19" height="19"></rect>
-                  <path d="M6.5 10.5h5.5M9.25 10.5V18" stroke-linecap="round"></path>
-                  <path d="M18 11.5c-.4-.7-1.1-1-2-1-1.2 0-2 .6-2 1.6 0 1 .7 1.4 2 1.8 1.3.4 2 .9 2 2 0 1.2-1 2.1-2.4 2.1-1.1 0-2-.4-2.5-1.2"
-                    stroke-linecap="round"></path>
-                </svg>
-                <span>TS</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="React"
-                data-full="React"
-                data-desc="A widely used interface library for building fast, interactive websites and web apps.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
-                  aria-hidden="true">
-                  <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"></circle>
-                  <ellipse cx="12" cy="12" rx="9.5" ry="3.8"></ellipse>
-                  <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"></ellipse>
-                  <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"></ellipse>
-                </svg>
-                <span>React</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Next.js"
-                data-full="Next.js"
-                data-desc="A modern React framework for production web apps—built for fast page loads, routing, and SEO.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  aria-hidden="true">
-                  <circle cx="12" cy="12" r="9.5"></circle>
-                  <path d="M8.5 16V8.5l8.8 11M15.5 8.5v4.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg>
-                <span>Next.js</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Rust"
-                data-full="Rust"
-                data-desc="A high-performance, memory-safe language used for fast, reliable backend and desktop software.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="12" r="7.5"></circle>
-                  <path d="M12 2.2v2.3M12 19.5v2.3M2.2 12h2.3M19.5 12h2.3M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"></path>
-                  <path d="M9.5 15.2V8.8h3.1a1.9 1.9 0 0 1 0 3.8H9.5m2.7 0 2.3 2.6"></path>
-                </svg>
-                <span>Rust</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Electron"
-                data-full="Electron"
-                data-desc="A framework for building cross-platform desktop apps for Windows, macOS, and Linux from one codebase.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                  aria-hidden="true">
-                  <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"></circle>
-                  <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(35 12 12)"></ellipse>
-                  <ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(-35 12 12)"></ellipse>
-                  <circle cx="19" cy="7.5" r="1.3" fill="currentColor" stroke="none"></circle>
-                  <circle cx="5" cy="16.5" r="1.3" fill="currentColor" stroke="none"></circle>
-                </svg>
-                <span>Electron</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="dev" data-term="Prisma"
-                data-full="Prisma"
-                data-desc="A modern database toolkit that keeps application data structured, type-safe, and easy to evolve.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <path d="M11.6 3 4.5 16.2l5.2 4.8L19.5 18 11.6 3Z"></path>
-                  <path d="M11.6 3 9.7 21"></path>
-                </svg>
-                <span>Prisma</span>
-              </button>
-            </li>
-          </ul>
-
-          <p class="tb-block-list">
-            High performing reliable applications. Maintained and built to last.
-          </p>
-        </article>
-
-        <article class="tb-block cat-cloud">
-          <div class="tb-block-head">
-            <h3 class="tb-block-name">Architecture &amp; Deployment</h3>
-            <span class="tb-block-count">02</span>
-          </div>
-
-          <ul class="tb-tool-logos" aria-label="Architecture and deployment tools">
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="IaaS"
-                data-full="Infrastructure as a Service"
-                data-desc="On-demand cloud servers, storage, and networking (AWS, Azure, GCP) without buying physical hardware.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="6"></rect>
-                  <rect x="3" y="14" width="18" height="6"></rect>
-                  <circle cx="7" cy="7" r="0.8" fill="currentColor" stroke="none"></circle>
-                  <circle cx="7" cy="17" r="0.8" fill="currentColor" stroke="none"></circle>
-                </svg>
-                <span>IaaS</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="Linux"
-                data-full="Linux"
-                data-desc="The stable, open-source operating system powering the vast majority of modern cloud servers.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 3c-2.5 0-4 2-4 4.8 0 1.4.4 2.5-.5 4.2-1 1.9-1.5 3.6-1.5 5 0 2.2 2.4 4 6 4s6-1.8 6-4c0-1.4-.5-3.1-1.5-5-.9-1.7-.5-2.8-.5-4.2C16 5 14.5 3 12 3Z"></path>
-                  <circle cx="10.4" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
-                  <circle cx="13.6" cy="7.2" r="0.8" fill="currentColor" stroke="none"></circle>
-                  <path d="M10.5 9.6c.8.6 2.2.6 3 0"></path>
-                </svg>
-                <span>Linux</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="Docker"
-                data-full="Docker"
-                data-desc="Packages an app and everything it needs into portable containers so it runs identically everywhere.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="6" y="8" width="3" height="2.6"></rect>
-                  <rect x="9.5" y="8" width="3" height="2.6"></rect>
-                  <rect x="13" y="8" width="3" height="2.6"></rect>
-                  <rect x="9.5" y="5" width="3" height="2.6"></rect>
-                  <path d="M3 13h15.5c1.1 0 2-.3 2.7-1.1-.4-1.3-1.4-1.6-2.4-1.4-.3-1.1-1.2-1.8-2.2-2"></path>
-                  <path d="M3 13c0 4 3 6.5 7.5 6.5 4.8 0 7.8-2.5 8.7-6.5"></path>
-                </svg>
-                <span>Docker</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="cloud" data-term="Git"
-                data-full="Git"
-                data-desc="Version control that tracks every code change safely, making collaboration and rollbacks effortless.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="7" cy="6" r="2.2"></circle>
-                  <circle cx="7" cy="18" r="2.2"></circle>
-                  <circle cx="17" cy="10" r="2.2"></circle>
-                  <path d="M7 8.2v7.6M17 12.2c0 2.8-2.5 4.2-7.8 5"></path>
-                </svg>
-                <span>Git</span>
-              </button>
-            </li>
-          </ul>
-
-          <p class="tb-block-list">
-            Automation, infrastructure, and seamless migrations to ensure a strong product launch.
-          </p>
-        </article>
-
-        <article class="tb-block cat-sec">
-          <div class="tb-block-head">
-            <h3 class="tb-block-name">Production Security &amp; Reliability</h3>
-            <span class="tb-block-count">03</span>
-          </div>
-
-          <ul class="tb-tool-logos" aria-label="Security and reliability capabilities">
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="sec" data-term="WAF"
-                data-full="Web Application Firewall"
-                data-desc="Filters incoming web traffic to block bots, attacks, and malicious requests before they hit your app.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 21s7-3.5 7-9V5.5L12 3 5 5.5V12c0 5.5 7 9 7 9Z"></path>
-                  <path d="M8.5 10h7M8.5 13.5h7M12 10v3.5"></path>
-                </svg>
-                <span>WAF</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="sec" data-term="IAM"
-                data-full="Identity &amp; Access Management"
-                data-desc="Controls exactly who—and which services—can access your cloud resources, following least-privilege rules.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="9.5" cy="8" r="3.5"></circle>
-                  <path d="M3.5 19.5c.8-3.2 3.1-5 6-5s5.2 1.8 6 5"></path>
-                  <path d="M17.5 11.5v5M15 14h5"></path>
-                </svg>
-                <span>IAM</span>
-              </button>
-            </li>
-            <li>
-              <button type="button" class="tb-tool-chip js-tool-tip" data-cat="sec" data-term="SSO"
-                data-full="Single Sign-On"
-                data-desc="Lets your team sign into multiple apps securely with one trusted login instead of juggling passwords.">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="8.5" cy="12" r="4"></circle>
-                  <path d="M12.5 12h8M17.5 12v3M20.5 12v2"></path>
-                </svg>
-                <span>SSO</span>
-              </button>
-            </li>
-          </ul>
-
-          <p class="tb-block-list">
-            Monitored, secured, and backed up to make sure your product and data stays where we put it.
-          </p>
-        </article>
-      </div>
-
-      <!-- Tool / Acronym Explainer Comment Box -->
-      <div class="tb-tool-comment" id="tool-comment-box" role="status" aria-live="polite">
-        <div class="tb-tool-comment-head">
-          <span class="tb-tool-comment-title-wrap">
-            <span class="tb-swatch swatch-dev" id="tool-comment-swatch" aria-hidden="true"></span>
-            <strong class="tb-tool-comment-title" id="tool-comment-title">Quick Glossary</strong>
-          </span>
-          <span class="tb-eyebrow">Hover or click any tool above</span>
-        </div>
-        <p class="tb-tool-comment-desc" id="tool-comment-desc">
-          Not sure what an acronym or tool does? Hover or click any badge above for a plain-English explanation.
+        <p>
+          There are no investors, no paywalled tiers, and no hidden trackers here. Everything stewarded under this
+          banner remains free forever—for students, hobbyists, neighborhood labs, and anyone keeping modest hardware
+          alive.
+        </p>
+        <p>
+          We believe good software should belong to the people who use it. Rather than chasing hype or locking users
+          into closed ecosystems, we focus on calm stewardship, open licenses, and tools built to outlast trends.
         </p>
       </div>
     </section>
 
-    <!-- See For Yourself (Live Work) -->
-    <section class="tb-container tb-section" id="work">
-      <div class="tb-section-head">
-        <h2 class="tb-display md">See For Yourself</h2>
-        <p class="tb-section-sub">A few sites and products we’ve engineered from the ground up.</p>
+    <!-- 4-Column Ruled Principles Strip -->
+    <section class="paper-container principles-strip" aria-label="Core principles">
+      <div class="principle-cell principle-cell-ink">
+        <span class="kicker">I. License</span>
+        <strong>100% Open Source</strong>
       </div>
-
-      <div class="tb-work-grid">
-        <article class="tb-work-card">
-          <div class="tb-work-bar">
-            <span class="tb-work-bar-left">
-              <span class="tb-swatch swatch-dev" aria-hidden="true"></span>
-              <span class="tb-work-domain">getclearq.com</span>
-            </span>
-            <span class="tb-eyebrow">Live</span>
-          </div>
-          <button type="button" class="tb-work-thumb js-lightbox-trigger"
-            data-title="ClearQ"
-            data-url="https://www.getclearq.com/"
-            data-domain="getclearq.com"
-            data-img="assets/live_clearq.png"
-            data-desc="Full-stack web platform and frontend for an AI customer support desk."
-            aria-label="Preview ClearQ">
-            <img src="assets/live_clearq.png" alt="ClearQ screenshot" class="tb-work-img" loading="lazy">
-          </button>
-          <div class="tb-work-body">
-            <h3 class="tb-work-title">ClearQ</h3>
-            <p class="tb-work-desc">Full-stack web platform and frontend for an AI customer support desk.</p>
-            <div class="tb-work-actions">
-              <a href="https://www.getclearq.com/" target="_blank" rel="noopener noreferrer" class="tb-arrow-link">
-                Visit Live
-              </a>
-              <button type="button" class="btn tb-preview-btn js-lightbox-trigger"
-                data-title="ClearQ"
-                data-url="https://www.getclearq.com/"
-                data-domain="getclearq.com"
-                data-img="assets/live_clearq.png"
-                data-desc="Full-stack web platform and frontend for an AI customer support desk.">
-                Preview
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <article class="tb-work-card">
-          <div class="tb-work-bar">
-            <span class="tb-work-bar-left">
-              <span class="tb-swatch swatch-cloud" aria-hidden="true"></span>
-              <span class="tb-work-domain">SayvSuite</span>
-            </span>
-            <span class="tb-eyebrow">Preview</span>
-          </div>
-          <button type="button" class="tb-work-thumb js-lightbox-trigger"
-            data-title="SayvSuite"
-            data-img="assets/live_sayvsuite.png"
-            data-desc="Product site and web presence for a local-first desktop finance app."
-            aria-label="Preview SayvSuite">
-            <img src="assets/live_sayvsuite.png" alt="SayvSuite screenshot" class="tb-work-img" loading="lazy">
-          </button>
-          <div class="tb-work-body">
-            <h3 class="tb-work-title">SayvSuite</h3>
-            <p class="tb-work-desc">Product site and web presence for a local-first desktop finance app.</p>
-            <div class="tb-work-actions">
-              <button type="button" class="btn tb-preview-btn js-lightbox-trigger"
-                data-title="SayvSuite"
-                data-img="assets/live_sayvsuite.png"
-                data-desc="Product site and web presence for a local-first desktop finance app.">
-                Preview
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <article class="tb-work-card">
-          <div class="tb-work-bar">
-            <span class="tb-work-bar-left">
-              <span class="tb-swatch swatch-sec" aria-hidden="true"></span>
-              <span class="tb-work-domain">Perpetual Electric</span>
-            </span>
-            <span class="tb-eyebrow">Preview</span>
-          </div>
-          <button type="button" class="tb-work-thumb js-lightbox-trigger"
-            data-title="Perpetual Electric"
-            data-img="assets/live_perpetualelectric.png"
-            data-desc="Custom website and interactive solar calculator on managed cloud hosting."
-            aria-label="Preview Perpetual Electric">
-            <img src="assets/live_perpetualelectric.png" alt="Perpetual Electric screenshot" class="tb-work-img"
-              loading="lazy">
-          </button>
-          <div class="tb-work-body">
-            <h3 class="tb-work-title">Perpetual Electric</h3>
-            <p class="tb-work-desc">Custom website and interactive solar calculator on managed cloud hosting.</p>
-            <div class="tb-work-actions">
-              <button type="button" class="btn tb-preview-btn js-lightbox-trigger"
-                data-title="Perpetual Electric"
-                data-img="assets/live_perpetualelectric.png"
-                data-desc="Custom website and interactive solar calculator on managed cloud hosting.">
-                Preview
-              </button>
-            </div>
-          </div>
-        </article>
+      <div class="principle-cell">
+        <span class="kicker">II. Stewardship</span>
+        <strong>Community-Owned</strong>
+      </div>
+      <div class="principle-cell">
+        <span class="kicker">III. Access</span>
+        <strong>Free Forever</strong>
+      </div>
+      <div class="principle-cell">
+        <span class="kicker">IV. Privacy</span>
+        <strong>Zero Tracking</strong>
       </div>
     </section>
 
-    <!-- About -->
-    <section class="tb-container tb-section" id="about">
-      <div class="tb-about-grid">
-        <div class="tb-about-copy">
-          <h2 class="tb-display md">Modest Team.<br>Solid engineering.</h2>
-          <p class="tb-about-p">
-            No account managers, no agency runaround, and no long-term lock-in. Whether it’s a new product build, a site
-            overhaul, or taking an existing app to production, you work directly with the engineers writing the code.
+    <!-- Editorial & Statement of Principles -->
+    <section class="paper-container paper-section" id="charter">
+      <div class="charter-grid">
+        <article class="charter-editorial">
+          <span class="kicker">Editorial</span>
+          <h2 class="headline-md">Volunteer-Run. Owned by Everyone.</h2>
+          <p class="editorial-p dropcap">
+            Tundra Commons started as a small circle of Linux tinkerers rescuing aging laptops, trading notes, and
+            helping people step away from locked-down software. We keep things deliberately humble and grassroots.
           </p>
-          <a href="#contact" class="btn primary tb-btn-lg js-open-modal">Get in Touch</a>
-        </div>
+          <p class="editorial-p">
+            Nothing here exists for shareholders or surveillance. Our work stays in the public commons under clear open
+            licenses so anyone can study it, adapt it, and pass it along.
+          </p>
+        </article>
 
-        <div class="tb-ruled">
-          <div class="tb-ruled-item">
-            <span class="tb-eyebrow">01</span>
-            <h3>Launch or scale</h3>
-            <p>Start with a single build or product launch—or keep us on to ship new features.</p>
+        <div class="charter-ledger">
+          <div class="ledger-head halftone-tint">
+            <span class="kicker">Statement of Principles</span>
           </div>
-          <div class="tb-ruled-item">
-            <span class="tb-eyebrow">02</span>
-            <h3>100% remote</h3>
-            <p>Development, cloud architecture, and deployments handled seamlessly without agency overhead.</p>
+          <div class="ledger-item">
+            <span class="kicker">Article I</span>
+            <h3>Free Forever</h3>
+            <p>Every tool and guide stewarded here is released under open licenses for unrestricted public benefit.</p>
           </div>
-          <div class="tb-ruled-item">
-            <span class="tb-eyebrow">03</span>
-            <h3>Yours to keep</h3>
-            <p>Your code repositories, domains, and AWS, Azure, or GCP accounts always stay in your name.</p>
+          <div class="ledger-item">
+            <span class="kicker">Article II</span>
+            <h3>Built for Modest Hardware</h3>
+            <p>We favor lean, long-lived software so older machines remain useful for years instead of becoming waste.</p>
+          </div>
+          <div class="ledger-item">
+            <span class="kicker">Article III</span>
+            <h3>Open Stewardship</h3>
+            <p>Decisions and work stay transparent and community-owned—free to inspect, fork, and improve.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Inverted Ink Footer -->
-  <footer class="tb-footer">
-    <div class="tb-container tb-footer-inner">
-      <div class="tb-footer-brand">
-        <a href="#" class="tb-wordmark">Tundra<span class="tb-brand-accent">Tech</span></a>
-        <p>Remote full-stack web, app, and cloud product engineering.</p>
-        <p class="tb-footer-copy">&copy; 2026 Tundra Tech. All rights reserved.</p>
+  <!-- Vintage Broadsheet Colophon Footer -->
+  <footer class="paper-footer">
+    <div class="paper-container footer-inner">
+      <div class="footer-colophon">
+        <a href="#" class="footer-wordmark">Tundra Commons</a>
+        <p>Grassroots Linux &amp; Free/Open-Source Software stewardship for the public commons. Free forever, zero
+          trackers, community-owned.</p>
       </div>
 
-      <nav aria-label="Sections">
-        <a href="#services">What We Do</a>
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact" class="js-open-modal">Get in Touch</a>
-      </nav>
-
-      <nav aria-label="Legal">
-        <a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Policy</a>
-        <a href="#" class="js-open-terms" id="footer-terms-link">End User Agreement</a>
+      <nav aria-label="Policies">
+        <span class="kicker">Notices</span>
+        <a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Pledge</a>
+        <a href="#" class="js-open-terms" id="footer-terms-link">Licensing &amp; Governance</a>
       </nav>
     </div>
   </footer>
 
-  <!-- Contact Modal -->
-  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-heading"
-    hidden>
-    <div class="modal-panel">
-      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
-      <h2 class="tb-display sm modal-title" id="modal-heading">Get in Touch</h2>
-      <p class="modal-sub">Tell us what you're building and we’ll reply within a business day.</p>
-
-      <form id="modal-form" class="tb-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
-        <!-- Public Web3Forms form routing identifier -->
-        <input type="hidden" id="form-access-key" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
-        <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
-        <input type="hidden" name="from_name" value="Tundra Tech Contact Modal">
-        <input type="text" name="_gotcha" id="modal-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
-          aria-hidden="true">
-
-        <div class="tb-field">
-          <label for="form-name" class="tb-label">Name *</label>
-          <input type="text" name="name" id="form-name" placeholder="Your name" autocomplete="name" required>
-        </div>
-
-        <div class="tb-field">
-          <label for="form-email" class="tb-label">Email *</label>
-          <input type="email" name="email" id="form-email" placeholder="you@company.com" autocomplete="email" required>
-        </div>
-
-        <div class="tb-field">
-          <label for="form-website" class="tb-label">Company or Site</label>
-          <input type="text" name="website" id="form-website" placeholder="Optional" autocomplete="organization">
-        </div>
-
-        <div class="tb-field">
-          <label for="form-message" class="tb-label">What are you working on? *</label>
-          <textarea name="message" id="form-message"
-            placeholder="Website, web or desktop app, cloud architecture, or product launch..." required></textarea>
-        </div>
-
-        <button type="submit" class="btn primary tb-btn-lg tb-btn-full" id="modal-submit-btn">Send Message</button>
-        <p class="form-status" id="modal-form-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </div>
-
-  <!-- Project Preview Lightbox -->
-  <div class="modal-backdrop" id="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title"
-    hidden>
-    <div class="modal-panel lightbox-panel">
-      <button type="button" class="modal-close" id="lightbox-close" aria-label="Close preview">&times;</button>
-      <div class="lightbox-media">
-        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" id="lightbox-img"
-          alt="Project preview" class="lightbox-img">
-      </div>
-      <div class="lightbox-footer">
-        <div>
-          <h2 class="tb-display sm lightbox-title" id="lightbox-title">Project</h2>
-          <p class="lightbox-desc" id="lightbox-desc"></p>
-        </div>
-        <div class="lightbox-actions">
-          <a href="#" id="lightbox-live-link" target="_blank" rel="noopener noreferrer" class="btn primary">
-            Visit Live &rarr;
-          </a>
-          <button type="button" class="btn js-open-modal js-close-lightbox">
-            Get in Touch
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Privacy Policy Modal -->
+  <!-- Privacy Pledge Modal -->
   <div class="modal-backdrop" id="privacy-backdrop" role="dialog" aria-modal="true"
     aria-labelledby="privacy-modal-title" hidden>
     <div class="modal-panel legal-panel">
-      <button type="button" class="modal-close" id="privacy-modal-close" aria-label="Close privacy policy">&times;</button>
-      <h2 class="tb-display sm modal-title" id="privacy-modal-title">Privacy Policy</h2>
-      <p class="modal-sub">Last updated: August 2026</p>
+      <button type="button" class="modal-close" id="privacy-modal-close" aria-label="Close privacy pledge">&times;</button>
+      <span class="kicker">Zero Trackers</span>
+      <h2 class="headline-sm modal-title" id="privacy-modal-title">Privacy Pledge</h2>
+      <p class="modal-sub">Plain-English commitment to every visitor.</p>
 
       <div class="legal-body">
         <section class="legal-section">
-          <h3>1. Overview</h3>
-          <p>Tundra Tech respects your privacy and safeguards any contact or project information you choose to share
-            through our website and services.</p>
+          <h3>1. Zero Data Collection</h3>
+          <p>This site collects no personal information, runs no analytics, sets no tracking cookies, and embeds no ad
+            networks or third-party scripts.</p>
         </section>
 
         <section class="legal-section">
-          <h3>2. Information We Collect</h3>
-          <p>We only collect what you voluntarily enter in our contact forms—such as your name, email address, optional
-            phone number, company or website, and message.</p>
-        </section>
-
-        <section class="legal-section">
-          <h3>3. How We Use It</h3>
-          <p>We use your information only to reply to your message, scope work, and deliver the web, application, and
-            cloud engineering services you request.</p>
-        </section>
-
-        <section class="legal-section">
-          <h3>4. No Selling or Sharing</h3>
-          <p>We never sell, rent, or trade your information to third parties. All form submissions are sent over
-            encrypted HTTPS.</p>
+          <h3>2. Display Preference Only</h3>
+          <p>The only browser storage used is a single local flag if you switch between Newsprint and Night Ink display
+            modes. It never leaves your device.</p>
         </section>
       </div>
 
       <div class="legal-footer">
-        <button type="button" class="btn tb-btn-full js-close-privacy">Close</button>
+        <button type="button" class="paper-btn paper-btn-full js-close-privacy">Close</button>
       </div>
     </div>
   </div>
 
-  <!-- End User Agreement Modal -->
+  <!-- Licensing & Governance Modal -->
   <div class="modal-backdrop" id="terms-backdrop" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title"
     hidden>
     <div class="modal-panel legal-panel">
-      <button type="button" class="modal-close" id="terms-modal-close" aria-label="Close terms">&times;</button>
-      <h2 class="tb-display sm modal-title" id="terms-modal-title">End User Agreement</h2>
-      <p class="modal-sub">Last updated: August 2026</p>
+      <button type="button" class="modal-close" id="terms-modal-close" aria-label="Close licensing">&times;</button>
+      <span class="kicker">Open Commons</span>
+      <h2 class="headline-sm modal-title" id="terms-modal-title">Licensing &amp; Governance</h2>
+      <p class="modal-sub">How our free software and documentation stay open forever.</p>
 
       <div class="legal-body">
         <section class="legal-section">
-          <h3>1. Acceptance of Terms</h3>
-          <p>By using Tundra Tech&rsquo;s website or engaging our web, application, and cloud engineering services, you
-            agree to these terms.</p>
+          <h3>1. Free &amp; Open-Source Licensing</h3>
+          <p>Software stewarded by Tundra Commons is published under recognized free software licenses—primarily GNU
+            GPLv3 and MIT/Apache open-source licenses.</p>
         </section>
 
         <section class="legal-section">
-          <h3>2. Scope of Services</h3>
-          <p>Tundra Tech provides remote full-stack web and application development, cloud architecture and migrations
-            (AWS, Azure, GCP), deployment automation, cloud networking, security hardening, and ongoing product
-            engineering.</p>
+          <h3>2. Free Documentation</h3>
+          <p>Published guides and editorial text are shared under Creative Commons Attribution-ShareAlike 4.0
+            (CC-BY-SA 4.0) so anyone may copy, mirror, and share them freely.</p>
         </section>
 
         <section class="legal-section">
-          <h3>3. Ownership</h3>
-          <p>Upon full payment, you retain 100% ownership of custom code, designs, repositories, domains, and cloud
-            accounts created or managed for you.</p>
-        </section>
-
-        <section class="legal-section">
-          <h3>4. Cloud &amp; Third-Party Costs</h3>
-          <p>Cloud usage, domain registrations, hosting, and third-party services (AWS, Azure, GCP, APIs) stay in your
-            accounts or are billed pass-through at cost.</p>
-        </section>
-
-        <section class="legal-section">
-          <h3>5. Projects vs. Retainers</h3>
-          <p>Monthly retainers cover ongoing maintenance, updates, and support. New builds, full cloud migrations, and
-            major overhauls are scoped separately up front.</p>
+          <h3>3. Public Benefit Stewardship</h3>
+          <p>Tundra Commons exists strictly for public benefit and open-source stewardship, remaining community-owned
+            and free of vendor lock-in.</p>
         </section>
       </div>
 
       <div class="legal-footer">
-        <button type="button" class="btn tb-btn-full js-close-terms">Close</button>
+        <button type="button" class="paper-btn paper-btn-full js-close-terms">Close</button>
       </div>
     </div>
   </div>
 
   <script src="glacier.js" defer></script>
-  <!-- Counter.dev Privacy Analytics -->
-  <!-- TODO(security): Pin a specific version and add Subresource Integrity (SRI) if Counter.dev publishes versioned script releases. -->
-  <script src="https://cdn.counter.dev/script.js" data-id="001f682b-993e-48af-99c7-41fc0d44f72b"
-    data-utcoffset="-4" defer></script>
 </body>
 
 </html>
