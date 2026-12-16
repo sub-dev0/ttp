@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Tundra Tech — Remote Full-Stack Web, App & Cloud Product Engineering. We design and build fast websites, web apps, and desktop software—plus the cloud architecture, security, and deployments to run them reliably at scale.">
+
+  <!-- Archiving Restriction Meta Tags -->
+  <!-- Note: Remove "noindex, nofollow" below when you want Google Search to index this page. -->
+  <meta name="robots" content="noarchive, noindex, nofollow, noimageindex">
+  <meta name="ia_archiver" content="noarchive, disallow">
+  <meta name="archive.org_bot" content="noarchive">
+  <meta name="wayback-bot" content="noarchive">
+
+  <!-- Strict Content Security Policy (no unsafe-inline or unsafe-eval) -->
+  <!-- TODO(security): Configure HTTP response headers at the hosting/CDN edge for X-Frame-Options: DENY, CSP frame-ancestors 'none', Strict-Transport-Security, and X-Content-Type-Options: nosniff. -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' https://cdn.counter.dev; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://cdn.counter.dev https://counter.dev; form-action 'self' https://api.web3forms.com; object-src 'none'; base-uri 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tundra Tech — Remote Full-Stack Web, App &amp; Cloud Product Engineering">
+  <meta property="og:description"
+    content="Tundra Tech — Remote Full-Stack Web, App & Cloud Product Engineering.">
+  <title>Tundra Tech — Remote Full-Stack Web, App &amp; Cloud Product Engineering</title>
+
+  <!-- Modern Clean Typography: Outfit & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="nav-brand">
+        <span class="brand-name">Tundra <span>Tech</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#services" class="nav-link">What We Do</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-white btn-sm js-open-modal" id="nav-cta">Get in Touch</a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="nav-list">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">Development Operations 100% Remote</span>
+
+          <h1 class="hero-title">
+            Chill Out.<br>
+            <span class="hero-accent">We’ll Take It from Here.</span>
+          </h1>
+
+          <p class="hero-lead">
+            As End-End Product Engineers, we design and build cutting edge scalable applications and software. We handle
+            the entire process from code-deploy-secure.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-white" id="hero-primary-cta">
+              See Our Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-ghost" id="hero-secondary-cta">What We Do</a>
+          </div>
+        </div>
+
+        <!-- Direct Contact Card -->
+        <aside class="contact-card" id="contact-card" aria-labelledby="contact-card-heading">
+          <h2 class="contact-card-title" id="contact-card-heading">Start a conversation</h2>
+          <p class="contact-card-sub">Tell us what you're building and we’ll reply within a business day.</p>
+
+          <form id="hero-contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST"
+            novalidate>
+            <!-- Public Web3Forms form routing identifier -->
+            <input type="hidden" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
+            <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
+            <input type="hidden" name="from_name" value="Tundra Tech Website">
+            <input type="text" name="_gotcha" id="hero-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
+              aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="hero-form-name" class="field-label">Name *</label>
+                <input type="text" name="name" id="hero-form-name" class="input" placeholder="Your name"
+                  autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="hero-form-email" class="field-label">Email *</label>
+                <input type="email" name="email" id="hero-form-email" class="input" placeholder="you@company.com"
+                  autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="hero-form-website" class="field-label">Company or Site</label>
+                <input type="text" name="website" id="hero-form-website" class="input" placeholder="Optional"
+                  autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="hero-form-phone" class="field-label">Phone</label>
+                <input type="tel" name="phone" id="hero-form-phone" class="input" placeholder="Optional"
+                  autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="hero-form-message" class="field-label">What are you working on? *</label>
+              <textarea name="message" id="hero-form-message" class="input textarea"
+                placeholder="Website, web or desktop app, cloud architecture, or product launch..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent btn-full" id="hero-submit-btn">Send Message</button>
+            <p class="form-status" id="hero-form-status" role="status" aria-live="polite"></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Core Stack Strip -->
+    <div class="stack-strip" aria-label="Core stack">
+      <div class="container stack-inner">
+        <span class="stack-label">Stack</span>
+        <ul class="stack-list">
+          <li>Front &amp; Backend</li>
+          <li>Modern Frameworks</li>
+          <li>Cloud Compute</li>
+          <li>Reliable Code</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- What We Do -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">What We Do</h2>
+          <p class="section-sub">End-to-end web and app engineering—from initial code to secure, scalable cloud production.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Web &amp; App Development</h3>
+            <p class="service-desc">
+              High performing reliable applications. Maintained and built to last.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Architecture &amp; Deployment</h3>
+            <p class="service-desc">
+              Automation, infrastructure, and seamless migrations to ensure a strong product launch.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Production Security &amp; Reliability</h3>
+            <p class="service-desc">
+              Monitored, secured, and backed up to make sure your product and data stays where we put it.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">See For Yourself</h2>
+          <p class="section-sub">A few sites and products we’ve engineered from the ground up.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <button type="button" class="work-thumb js-lightbox-trigger"
+              data-title="ClearQ"
+              data-url="https://www.getclearq.com/"
+              data-domain="getclearq.com"
+              data-img="assets/live_clearq.png"
+              data-desc="Full-stack web platform and frontend for an AI customer support desk."
+              aria-label="Preview ClearQ">
+              <img src="assets/live_clearq.png" alt="ClearQ screenshot" class="work-img" loading="lazy">
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">ClearQ</h3>
+                <span class="work-domain">getclearq.com</span>
+              </div>
+              <p class="work-desc">Full-stack web platform and frontend for an AI customer support desk.</p>
+              <div class="work-actions">
+                <a href="https://www.getclearq.com/" target="_blank" rel="noopener noreferrer" class="work-link">
+                  Visit Live
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="work-preview-link js-lightbox-trigger"
+                  data-title="ClearQ"
+                  data-url="https://www.getclearq.com/"
+                  data-domain="getclearq.com"
+                  data-img="assets/live_clearq.png"
+                  data-desc="Full-stack web platform and frontend for an AI customer support desk.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <button type="button" class="work-thumb js-lightbox-trigger"
+              data-title="SayvSuite"
+              data-url="https://sayvsuite.com"
+              data-domain="sayvsuite.com"
+              data-img="assets/live_sayvsuite.png"
+              data-desc="Product site and web presence for a local-first desktop finance app."
+              aria-label="Preview SayvSuite">
+              <img src="assets/live_sayvsuite.png" alt="SayvSuite screenshot" class="work-img" loading="lazy">
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">SayvSuite</h3>
+                <span class="work-domain">sayvsuite.com</span>
+              </div>
+              <p class="work-desc">Product site and web presence for a local-first desktop finance app.</p>
+              <div class="work-actions">
+                <a href="https://sayvsuite.com" target="_blank" rel="noopener noreferrer" class="work-link">
+                  Visit Live
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="work-preview-link js-lightbox-trigger"
+                  data-title="SayvSuite"
+                  data-url="https://sayvsuite.com"
+                  data-domain="sayvsuite.com"
+                  data-img="assets/live_sayvsuite.png"
+                  data-desc="Product site and web presence for a local-first desktop finance app.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <button type="button" class="work-thumb js-lightbox-trigger"
+              data-title="Perpetual Electric"
+              data-url="http://perpetualelectric.net/"
+              data-domain="perpetualelectric.net"
+              data-img="assets/live_perpetualelectric.png"
+              data-desc="Custom website and interactive solar calculator on managed cloud hosting."
+              aria-label="Preview Perpetual Electric">
+              <img src="assets/live_perpetualelectric.png" alt="Perpetual Electric screenshot" class="work-img"
+                loading="lazy">
+            </button>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">Perpetual Electric</h3>
+                <span class="work-domain">perpetualelectric.net</span>
+              </div>
+              <p class="work-desc">Custom website and interactive solar calculator on managed cloud hosting.</p>
+              <div class="work-actions">
+                <a href="http://perpetualelectric.net/" target="_blank" rel="noopener noreferrer" class="work-link">
+                  Visit Live
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+                <button type="button" class="work-preview-link js-lightbox-trigger"
+                  data-title="Perpetual Electric"
+                  data-url="http://perpetualelectric.net/"
+                  data-domain="perpetualelectric.net"
+                  data-img="assets/live_perpetualelectric.png"
+                  data-desc="Custom website and interactive solar calculator on managed cloud hosting.">
+                  Preview
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2 class="section-title">Modest Team. Solid engineering.</h2>
+          <p class="about-p">
+            No account managers, no agency runaround, and no long-term lock-in. Whether it’s a new product build, a site
+            overhaul, or taking an existing app to production, you work directly with the engineers writing the code.
+          </p>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-white js-open-modal">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="about-points">
+          <div class="point-card">
+            <h3>Launch or scale</h3>
+            <p>Start with a single build or product launch—or keep us on to ship new features.</p>
+          </div>
+          <div class="point-card">
+            <h3>100% remote</h3>
+            <p>Development, cloud architecture, and deployments handled seamlessly without agency overhead.</p>
+          </div>
+          <div class="point-card">
+            <h3>Yours to keep</h3>
+            <p>Your code repositories, domains, and AWS, Azure, or GCP accounts always stay in your name.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="brand">
+            <span class="brand-name">Tundra <span>Tech</span></span>
+          </a>
+          <p class="footer-tagline">Remote full-stack web, app, and cloud product engineering.</p>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#services">What We Do</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="js-open-modal">Get in Touch</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Tundra Tech. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#" class="js-open-privacy" id="footer-privacy-link">Privacy Policy</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="#" class="js-open-terms" id="footer-terms-link">End User Agreement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-heading"
+    hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <h2 class="modal-title" id="modal-heading">Get in Touch</h2>
+      <p class="modal-sub">Tell us what you're building and we’ll reply within a business day.</p>
+
+      <form id="modal-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <!-- Public Web3Forms form routing identifier -->
+        <input type="hidden" id="form-access-key" name="access_key" value="37764cb8-b6cf-4cc2-9423-c4b1eaf41b07">
+        <input type="hidden" name="subject" value="New Inquiry — Tundra Tech">
+        <input type="hidden" name="from_name" value="Tundra Tech Contact Modal">
+        <input type="text" name="_gotcha" id="modal-honeypot" class="hp-field" tabindex="-1" autocomplete="off"
+          aria-hidden="true">
+
+        <div class="field">
+          <label for="form-name" class="field-label">Name *</label>
+          <input type="text" name="name" id="form-name" class="input" placeholder="Your name" autocomplete="name"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="form-email" class="field-label">Email *</label>
+          <input type="email" name="email" id="form-email" class="input" placeholder="you@company.com"
+            autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="form-website" class="field-label">Company or Site</label>
+          <input type="text" name="website" id="form-website" class="input" placeholder="Optional"
+            autocomplete="organization">
+        </div>
+
+        <div class="field">
+          <label for="form-message" class="field-label">What are you working on? *</label>
+          <textarea name="message" id="form-message" class="input textarea"
+            placeholder="Website, web or desktop app, cloud architecture, or product launch..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-full" id="modal-submit-btn">Send Message</button>
+        <p class="form-status" id="modal-form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project Preview Lightbox -->
+  <div class="modal-backdrop" id="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title"
+    hidden>
+    <div class="modal-panel lightbox-panel">
+      <button type="button" class="modal-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+      <div class="lightbox-media">
+        <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" id="lightbox-img"
+          alt="Project preview" class="lightbox-img">
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h2 class="lightbox-title" id="lightbox-title">Project</h2>
+          <p class="lightbox-desc" id="lightbox-desc"></p>
+        </div>
+        <div class="lightbox-actions">
+          <a href="#" id="lightbox-live-link" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-sm">
+            Visit Live
+          </a>
+          <button type="button" class="btn btn-ghost btn-sm js-open-modal js-close-lightbox">
+            Get in Touch
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal-backdrop" id="privacy-backdrop" role="dialog" aria-modal="true"
+    aria-labelledby="privacy-modal-title" hidden>
+    <div class="modal-panel legal-panel">
+      <button type="button" class="modal-close" id="privacy-modal-close" aria-label="Close privacy policy">&times;</button>
+      <h2 class="modal-title" id="privacy-modal-title">Privacy Policy</h2>
+      <p class="modal-sub">Last updated: August 2026</p>
+
+      <div class="legal-body">
+        <section class="legal-section">
+          <h3>1. Overview</h3>
+          <p>Tundra Tech respects your privacy and safeguards any contact or project information you choose to share
+            through our website and services.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>2. Information We Collect</h3>
+          <p>We only collect what you voluntarily enter in our contact forms—such as your name, email address, optional
+            phone number, company or website, and message.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>3. How We Use It</h3>
+          <p>We use your information only to reply to your message, scope work, and deliver the web, application, and
+            cloud engineering services you request.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>4. No Selling or Sharing</h3>
+          <p>We never sell, rent, or trade your information to third parties. All form submissions are sent over
+            encrypted HTTPS.</p>
+        </section>
+      </div>
+
+      <div class="legal-footer">
+        <button type="button" class="btn btn-ghost btn-full js-close-privacy">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- End User Agreement Modal -->
+  <div class="modal-backdrop" id="terms-backdrop" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title"
+    hidden>
+    <div class="modal-panel legal-panel">
+      <button type="button" class="modal-close" id="terms-modal-close" aria-label="Close terms">&times;</button>
+      <h2 class="modal-title" id="terms-modal-title">End User Agreement</h2>
+      <p class="modal-sub">Last updated: August 2026</p>
+
+      <div class="legal-body">
+        <section class="legal-section">
+          <h3>1. Acceptance of Terms</h3>
+          <p>By using Tundra Tech&rsquo;s website or engaging our web, application, and cloud engineering services, you
+            agree to these terms.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>2. Scope of Services</h3>
+          <p>Tundra Tech provides remote full-stack web and application development, cloud architecture and migrations
+            (AWS, Azure, GCP), deployment automation, cloud networking, security hardening, and ongoing product
+            engineering.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>3. Ownership</h3>
+          <p>Upon full payment, you retain 100% ownership of custom code, designs, repositories, domains, and cloud
+            accounts created or managed for you.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>4. Cloud &amp; Third-Party Costs</h3>
+          <p>Cloud usage, domain registrations, hosting, and third-party services (AWS, Azure, GCP, APIs) stay in your
+            accounts or are billed pass-through at cost.</p>
+        </section>
+
+        <section class="legal-section">
+          <h3>5. Projects vs. Retainers</h3>
+          <p>Monthly retainers cover ongoing maintenance, updates, and support. New builds, full cloud migrations, and
+            major overhauls are scoped separately up front.</p>
+        </section>
+      </div>
+
+      <div class="legal-footer">
+        <button type="button" class="btn btn-ghost btn-full js-close-terms">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="glacier.js" defer></script>
+  <!-- Counter.dev Privacy Analytics -->
+  <!-- TODO(security): Pin a specific version and add Subresource Integrity (SRI) if Counter.dev publishes versioned script releases. -->
+  <script src="https://cdn.counter.dev/script.js" data-id="001f682b-993e-48af-99c7-41fc0d44f72b"
+    data-utcoffset="-4" defer></script>
+</body>
+
+</html>

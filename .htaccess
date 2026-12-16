@@ -1,0 +1,20 @@
+# ==============================================================================
+# Tundra Tech - Anti-Archiving & Security Server Rules (.htaccess / Apache)
+# ==============================================================================
+
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noarchive, nocache, nosnippet, noindex, nofollow, noimageindex"
+    Header set Cache-Control "no-store, no-cache, must-revalidate"
+    Header set X-Frame-Options "DENY"
+    Header set Content-Security-Policy "frame-ancestors 'none';"
+    Header set X-Content-Type-Options "nosniff"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+</IfModule>
+
+# Block Internet Archive / Wayback Machine and web archiver user agents at server level
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_USER_AGENT} (ia_archiver|ia_archiver-web\.archive\.org|archive\.org_bot|Wayback|Archive-It|ArchiveIt|Heritrix|PageFreezer|SpecialArchiver|archive\.is|archive\.today|archive\.ph|HTTrack) [NC]
+    RewriteRule ^ - [F,L]
+</IfModule>
